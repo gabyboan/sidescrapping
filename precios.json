@@ -1065,8 +1065,8 @@
       "secuencia": 0
     },
     "22137-2CEPB8": {
-      "centavos": 315000000,
-      "secuencia": 0
+      "centavos": 368000000,
+      "secuencia": 1
     },
     "22137-9UH72X": {
       "centavos": 20000000,
@@ -1081,8 +1081,8 @@
       "secuencia": 0
     },
     "22137-NJUQPR": {
-      "centavos": 360000000,
-      "secuencia": 0
+      "centavos": 410000000,
+      "secuencia": 1
     },
     "22137-WJVF8Y": {
       "centavos": 13500000,
@@ -2270,6 +2270,10 @@
     },
     "22486-NQPS6A": {
       "centavos": 36999950,
+      "secuencia": 0
+    },
+    "22486-REQWRH": {
+      "centavos": 377999800,
       "secuencia": 0
     },
     "22486-UKWRS8": {
