@@ -405,8 +405,8 @@
       "secuencia": 0
     },
     "21218-253PJW": {
-      "centavos": 89999900,
-      "secuencia": 0
+      "centavos": 95041900,
+      "secuencia": 1
     },
     "21218-3AUUD9": {
       "centavos": 50999900,
@@ -425,44 +425,44 @@
       "secuencia": 0
     },
     "21218-4GYXSF": {
-      "centavos": 74887100,
-      "secuencia": 0
+      "centavos": 74139900,
+      "secuencia": 1
     },
     "21218-5ABY63": {
-      "centavos": 90446900,
-      "secuencia": 0
+      "centavos": 89247900,
+      "secuencia": 1
     },
     "21218-62Z96T": {
       "centavos": 231239900,
       "secuencia": 0
     },
     "21218-6C3FFU": {
-      "centavos": 90125900,
-      "secuencia": 0
+      "centavos": 105283900,
+      "secuencia": 1
     },
     "21218-6DEJMT": {
-      "centavos": 96318900,
-      "secuencia": 0
+      "centavos": 100506900,
+      "secuencia": 1
     },
     "21218-6F8MX4": {
       "centavos": 33477900,
       "secuencia": 0
     },
     "21218-6VC9XY": {
-      "centavos": 80709900,
-      "secuencia": 0
+      "centavos": 87840900,
+      "secuencia": 1
     },
     "21218-7Z9GSD": {
       "centavos": 104693500,
       "secuencia": 0
     },
     "21218-89B8GQ": {
-      "centavos": 92329900,
-      "secuencia": 0
+      "centavos": 104945900,
+      "secuencia": 1
     },
     "21218-AM2WAB": {
-      "centavos": 66109900,
-      "secuencia": 0
+      "centavos": 64125900,
+      "secuencia": 1
     },
     "21218-ARYJGX": {
       "centavos": 21291900,
@@ -477,32 +477,32 @@
       "secuencia": 0
     },
     "21218-DTFT9Q": {
-      "centavos": 54347900,
-      "secuencia": 0
+      "centavos": 53758900,
+      "secuencia": 1
     },
     "21218-EET5SF": {
-      "centavos": 38149900,
-      "secuencia": 0
+      "centavos": 37005900,
+      "secuencia": 1
     },
     "21218-FQA5VJ": {
       "centavos": 90789900,
       "secuencia": 0
     },
     "21218-FUEVP9": {
-      "centavos": 50013900,
-      "secuencia": 0
+      "centavos": 58513900,
+      "secuencia": 1
     },
     "21218-G8W2WK": {
-      "centavos": 31058800,
-      "secuencia": 0
+      "centavos": 28244900,
+      "secuencia": 1
     },
     "21218-GKKXGV": {
-      "centavos": 65349900,
-      "secuencia": 0
+      "centavos": 62049900,
+      "secuencia": 1
     },
     "21218-J37X9N": {
-      "centavos": 31058800,
-      "secuencia": 0
+      "centavos": 28244900,
+      "secuencia": 1
     },
     "21218-JA33V9": {
       "centavos": 77798900,
@@ -537,8 +537,8 @@
       "secuencia": 0
     },
     "21218-R233G2": {
-      "centavos": 82460900,
-      "secuencia": 0
+      "centavos": 77059900,
+      "secuencia": 1
     },
     "21218-REMGHJ": {
       "centavos": 74959900,
@@ -549,12 +549,12 @@
       "secuencia": 0
     },
     "21218-TV32F4": {
-      "centavos": 21647000,
-      "secuencia": 0
+      "centavos": 19685900,
+      "secuencia": 1
     },
     "21218-WG6XGY": {
-      "centavos": 67229900,
-      "secuencia": 0
+      "centavos": 69229900,
+      "secuencia": 1
     },
     "21218-WWCUDF": {
       "centavos": 70511800,
@@ -2238,6 +2238,10 @@
     },
     "22485-XTUG5R": {
       "centavos": 50079950,
+      "secuencia": 0
+    },
+    "22486-3YGV4M": {
+      "centavos": 64999950,
       "secuencia": 0
     },
     "22486-58UNMF": {
