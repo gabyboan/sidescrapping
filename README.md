@@ -22,6 +22,10 @@ Para probarlo desde la pestaña **Actions**, elegí **Avisos de Sidecompras**, p
 
 GitHub puede deshabilitar los workflows programados en un repositorio público después de 60 días sin actividad. Si sucede, volvé a habilitarlo en la pestaña Actions.
 
+## Publicar el dashboard
+
+El workflow **Publicar dashboard** despliega `dashboard/` en Cloudflare Pages al cambiar sus archivos y permite ejecutarlo manualmente desde Actions. Para habilitarlo, creá un token de Cloudflare con permiso para editar Pages y guardalo en el repositorio como secreto de Actions llamado `CLOUDFLARE_API_TOKEN`. No lo agregues al código ni lo compartas por chat. Después de guardar el secreto, ejecutá el workflow manualmente una vez para publicar la versión actual.
+
 ## Precios y ofertas
 
 El tablero ordena las mejores ofertas por diferencia frente al promedio de precios comparables de otras tiendas, excluyendo el producto destacado del promedio. Cuando solo existe una referencia, muestra su precio y tienda sin llamarlo promedio. Permite consultar los enlaces y precios utilizados y descarta lecturas de más de 48 horas. Para las muestras de Vea y Más Online compara EAN válidos, disponibilidad, presentación y variantes; los archivos `comparaciones.json` y `comparaciones_side.json` se regeneran con sus respectivos catálogos.
