@@ -1,19 +1,16 @@
 #!/usr/bin/env python3
-"""Detecta productos nuevos y crea avisos como incidencias de GitHub."""
-import base64
+"""Consulta el catálogo completo y activa su seguimiento de cambios."""
 import json
 import os
 from pathlib import Path
 import re
 import sys
 import time
-from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / 'estado.json'
 SITE = 'https://sidecompras.com.ar'
-MARKER = re.compile(r'<!-- sidecompras-codes:([A-Za-z0-9_=-]+) -->')
 
 
 def get_json(url, *, token=None, payload=None):
@@ -71,53 +68,20 @@ def save_state(codes):
     os.replace(tmp, STATE)
 
 
-def marker(codes):
-    data = json.dumps(codes, ensure_ascii=True, separators=(',', ':')).encode()
-    return '<!-- sidecompras-codes:' + base64.urlsafe_b64encode(data).decode() + ' -->'
-
-
-def previously_alerted(api, token):
-    found = set()
-    for page in range(1, 1001):
-        issues = get_json(f'{api}/issues?state=all&per_page=100&page={page}', token=token)
-        if not isinstance(issues, list):
-            raise ValueError('Respuesta inesperada de GitHub')
-        for issue in issues:
-            for match in MARKER.finditer(issue.get('body') or ''):
-                codes = json.loads(base64.urlsafe_b64decode(match.group(1)).decode())
-                if not isinstance(codes, list) or not all(isinstance(code, str) for code in codes):
-                    raise ValueError('Marcador de aviso inválido')
-                found.update(codes)
-        if len(issues) < 100:
-            return found
-    raise RuntimeError('Demasiadas páginas de incidencias para comprobar avisos previos')
-
-
 def clean(value):
     # Evitar menciones y enlaces Markdown inesperados procedentes de la tienda.
     value = str(value or 'No informado').replace('@', '@\u200b').replace('\n', ' ').replace('\r', ' ')
     return re.sub(r'([\\`*_\[\]<>])', r'\\\1', value)
 
 
-def create_issue(api, token, products, *, test=False):
-    if test:
-        title = 'Prueba de aviso de Sidecompras'
-        body = ('Hola @gabyboan, esta es una prueba de las notificaciones del monitor. '
-                'No representa un producto nuevo. Podés cerrar esta incidencia.')
-    else:
-        title = f'Sidecompras: {len(products)} producto(s) nuevos'
-        lines = ['Hola @gabyboan, se detectaron estos productos nuevos en Sidecompras:\n']
-        for p in products:
-            from historico import effective_price, _money
-            cents = effective_price(p)
-            price = _money(cents) if cents else 'No informado'
-            condition = ' (bonificación sujeta a condiciones)' if p.get('reintegro') else ''
-            url = SITE + '/#/producto/' + quote(p['codigo'], safe='')
-            lines.append(f"- [{clean(p['titulo'])}]({url}) — {clean(p.get('comercio'))} — {clean(price)}{condition}")
-        lines.extend(['', 'Productos detectados desde el inicio del monitoreo.', '', marker([p['codigo'] for p in products])])
-        body = '\n'.join(lines)
+def create_test_issue(api, token):
     result = get_json(api + '/issues', token=token,
-                      payload={'title': title, 'body': body, 'assignees': ['gabyboan']})
+                      payload={
+                          'title': 'Prueba de aviso de Sidecompras',
+                          'body': ('Hola @gabyboan, esta es una prueba de las notificaciones del monitor. '
+                                   'No representa un cambio real. Podés cerrar esta incidencia.'),
+                          'assignees': ['gabyboan'],
+                      })
     print('Aviso creado:', result.get('html_url'), flush=True)
 
 
@@ -126,35 +90,45 @@ def main():
     repo = os.environ['GITHUB_REPOSITORY']
     api = 'https://api.github.com/repos/' + repo
     if '--prueba' in sys.argv:
-        create_issue(api, token, [], test=True)
+        create_test_issue(api, token)
         return
     current = fetch_catalog()
-    # Export before saving the state so newly detected products are marked.
-    try:
-        from exportar_catalogo import run as export_catalog
-        export_catalog(current)
-    except Exception as exc:
-        print(f'Error al exportar el catálogo visual: {exc}', file=sys.stderr, flush=True)
     seen = load_state()
     fresh = [p for code, p in current.items() if code not in seen]
-    if fresh:
-        already = previously_alerted(api, token)
-        unsent = [p for p in fresh if p['codigo'] not in already]
-        for i in range(0, len(unsent), 50):
-            create_issue(api, token, unsent[i:i + 50])
-        save_state(seen | current.keys())
-        print(f'Nuevos: {len(fresh)}; avisados en esta ejecución: {len(unsent)}.')
+    changes_failed = False
+    try:
+        import cambios
+        cambios.run(current, api, token,
+                    initial_new_codes={product['codigo'] for product in fresh})
+    except Exception as exc:
+        changes_failed = True
+        print(f'Error en cambios; no se avanzó la referencia: {exc}', file=sys.stderr, flush=True)
     else:
-        print(f'Sin novedades. Catálogo: {len(current)} productos.')
-    # Un fallo de una fuente de precios no debe impedir la detección de novedades
-    # ni el guardado correcto de los otros controles.
+        # Export before saving estado.json so newly detected products keep their first-detection time.
+        try:
+            from exportar_catalogo import run as export_catalog
+            export_catalog(current)
+        except Exception as exc:
+            print(f'Error al exportar el catálogo visual: {exc}', file=sys.stderr, flush=True)
+        if fresh:
+            save_state(seen | current.keys())
+            print(f'Nuevos detectados para el resumen de cambios: {len(fresh)}.')
+        else:
+            print(f'Sin productos nuevos. Catálogo: {len(current)} productos.')
+    # Un fallo de una fuente de precios no debe impedir ejecutar los otros controles.
     for module_name in ('historico', 'ofertas'):
         try:
             module = __import__(module_name)
-            module.run(current, api, token)
+            if module_name == 'historico':
+                # cambios.py agrupa todas las variaciones de precio en un solo aviso.
+                module.run(current, api, token, notify=False)
+            else:
+                module.run(current, api, token)
         except Exception as exc:
             print(f'Error en {module_name}; se reintentará: {exc}', file=sys.stderr, flush=True)
 
+    if changes_failed:
+        raise RuntimeError('No se pudo completar el seguimiento de cambios de Sidecompras')
 
 
 if __name__ == '__main__':

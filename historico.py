@@ -124,8 +124,8 @@ def _create_issue(api, token, events):
     print('Aviso de bajas creado:', response.get('html_url'), flush=True)
 
 
-def run(current, api, token):
-    """Registra precios y avisa bajas de al menos 20 % frente a la última observación.
+def run(current, api, token, *, notify=True):
+    """Actualiza el historial y, si notify es verdadero, alerta bajas de al menos 20 %.
 
     Sin archivo previo establece la referencia sin alertas. Conserva productos ausentes
     y precios no disponibles, y guarda sólo después de crear los avisos correspondientes.
@@ -152,11 +152,13 @@ def run(current, api, token):
             event_id = json.dumps([code, seq, price], ensure_ascii=True, separators=(',', ':'))
             events.append({'id': event_id, 'product': product, 'old': old, 'new': price})
     unsent = events
-    if events:
+    if events and notify:
         already = _already_alerted(api, token)
         unsent = [event for event in events if event['id'] not in already]
         for offset in range(0, len(unsent), 50):
             _create_issue(api, token, unsent[offset:offset + 50])
+    else:
+        unsent = []
     if next_records != records or not STATE.exists():
         _save(next_records)
     print(f'Precios: {len(next_records)} observados; bajas nuevas avisadas: {len(unsent)}.', flush=True)

@@ -4,6 +4,7 @@
   const SOURCE = 'https://raw.githubusercontent.com/gabyboan/sidescrapping/main/catalogo.json';
   const OTHER_SOURCE = 'https://raw.githubusercontent.com/gabyboan/sidescrapping/main/supermercados.json';
   const MARKET_SOURCE = 'https://raw.githubusercontent.com/gabyboan/sidescrapping/main/mercado.json';
+  const CHANGES_SOURCE = 'https://raw.githubusercontent.com/gabyboan/sidescrapping/main/cambios.json';
   const COMPARISON_SOURCES = ['comparaciones.json', 'comparaciones_side.json'].map(name => `https://raw.githubusercontent.com/gabyboan/sidescrapping/main/${name}`);
   const PAGE_SIZE = 24;
   // Plan 7: expire at midnight in Argentina after the published end date.
@@ -27,9 +28,75 @@
   const currencyCents = new Intl.NumberFormat('es-AR', {style:'currency', currency:'ARS', minimumFractionDigits:2, maximumFractionDigits:2});
   const percentFormat = new Intl.NumberFormat('es-AR', {maximumFractionDigits:1});
   const dateFormat = new Intl.DateTimeFormat('es-AR', {timeZone:'America/Argentina/Buenos_Aires', day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'});
+  const changeDateFormat = new Intl.DateTimeFormat('es-AR', {timeZone:'America/Argentina/Buenos_Aires', day:'numeric', month:'short', year:'numeric', hour:'2-digit', minute:'2-digit'});
   const money = cents => typeof cents === 'number' && Number.isFinite(cents) && cents > 0
     ? (cents % 100 ? currencyCents : currencyWhole).format(cents / 100)
     : 'Precio no informado';
+  function showChanges(data) {
+    if (!data || data.version !== 2 || !Array.isArray(data.cambios)) throw new Error('Formato inválido');
+    const updated = new Date(data.actualizado);
+    const changeCount = Number.isSafeInteger(data.total_cambios) ? data.total_cambios : data.cambios.length;
+    $('changeUpdated').textContent = Number.isNaN(updated.getTime())
+      ? 'Historial sin hora de actualización'
+      : `Última revisión: ${changeDateFormat.format(updated)} hs · ${number.format(data.productos_monitoreados || 0)} productos · ${number.format(changeCount)} cambios registrados`;
+    const list = $('changeList');
+    list.replaceChildren();
+    if (!data.cambios.length) {
+      list.append(textNode('p', 'change-empty', 'Todavía no se registraron modificaciones desde que comenzó el seguimiento.'));
+      return;
+    }
+    for (const change of data.cambios.slice(0, 20)) {
+      if (!change || typeof change.titulo !== 'string' || !Array.isArray(change.cambios)) continue;
+      const entry = document.createElement('article');
+      entry.className = 'change-entry';
+      const heading = document.createElement('div');
+      heading.className = 'change-entry-head';
+      const link = document.createElement('a');
+      link.href = typeof change.url === 'string' && change.url.startsWith('https://sidecompras.com.ar/')
+        ? change.url : 'https://sidecompras.com.ar/';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = change.titulo;
+      heading.append(link);
+      const observed = new Date(change.observado);
+      const time = document.createElement('time');
+      if (!Number.isNaN(observed.getTime())) {
+        time.dateTime = observed.toISOString();
+        time.textContent = `${changeDateFormat.format(observed)} hs`;
+      } else {
+        time.textContent = 'Hora no informada';
+      }
+      heading.append(time);
+      entry.append(heading);
+      const kinds = {alta:'Producto nuevo', baja:'Producto retirado', cambio:'Ficha modificada'};
+      if (kinds[change.tipo]) entry.append(textNode('span', 'change-kind', kinds[change.tipo]));
+      if (typeof change.comercio === 'string' && change.comercio) {
+        entry.append(textNode('p', 'change-merchant', change.comercio));
+      }
+      const details = document.createElement('ul');
+      for (const item of change.cambios) {
+        if (!item || typeof item.campo !== 'string') continue;
+        const row = document.createElement('li');
+        const oldValue = item.accion === 'agregado' ? '(campo nuevo)' : changeValue(item.campo, item.anterior);
+        const newValue = item.accion === 'eliminado' ? '(campo eliminado)' : changeValue(item.campo, item.nuevo);
+        row.textContent = `${item.etiqueta || item.campo}: ${oldValue} → ${newValue}`;
+        details.append(row);
+      }
+      entry.append(details);
+      list.append(entry);
+    }
+  }
+  function changeValue(field, value) {
+    if (value === null || value === undefined || value === '') return 'Sin dato';
+    if (typeof value === 'boolean') return value ? 'Sí' : 'No';
+    const name = field.split('.').pop();
+    const amount = typeof value === 'number' ? value : Number(value);
+    if (name.endsWith('_centavos') && Number.isSafeInteger(amount)) return money(amount);
+    if (name.startsWith('precio') && Number.isFinite(amount) && amount > 0) return currencyWhole.format(amount);
+    if (typeof value === 'number' && Number.isFinite(value)) return number.format(value);
+    const text = typeof value === 'object' ? JSON.stringify(value) : String(value);
+    return text.length > 180 ? `${text.slice(0, 177)}…` : text;
+  }
   const fold = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const textNode = (tag, className, text) => {
     const element = document.createElement(tag);
@@ -275,7 +342,7 @@
       return response.json();
     };
     const settle = promise => promise.then(value => ({value}), error => ({error}));
-    const requests = [SOURCE, OTHER_SOURCE, MARKET_SOURCE, ...COMPARISON_SOURCES].map(url => settle(getJson(url)));
+    const requests = [SOURCE, OTHER_SOURCE, MARKET_SOURCE, ...COMPARISON_SOURCES, CHANGES_SOURCE].map(url => settle(getJson(url)));
     try {
       const main = await requests[0];
       if (main.error) throw main.error;
@@ -341,6 +408,8 @@
             state.products.push(...items);
             comparisonsBySource[index - 1] = value.comparaciones;
             coverage.market = `SoloPrecio: ${number.format(items.length)} ofertas de celulares de tiendas externas; cobertura parcial.`;
+          } else if (index === 4) {
+            showChanges(value);
           } else {
             if (value.version !== 1 || !value.comparaciones || typeof value.comparaciones !== 'object' || Array.isArray(value.comparaciones)) throw new Error('Formato inválido');
             comparisonsBySource[index - 1] = value.comparaciones;
@@ -349,6 +418,7 @@
           console.warn('Fuente adicional no disponible:', error);
           if (index === 0) coverage.shops = ['Vea y Más Online: datos adicionales no disponibles en este momento.'];
           else if (index === 1) coverage.market = 'SoloPrecio: ofertas adicionales no disponibles en este momento.';
+          else if (index === 4) $('changeUpdated').textContent = 'Historial de cambios no disponible en este momento.';
           else coverage.comparisons = 'Algunas comparaciones de precios no están disponibles en este momento.';
         }
         remaining--;
