@@ -1,24 +1,24 @@
 {
-  "actualizado": "2026-12-17T12:03:01-03:00",
+  "actualizado": "2026-12-17T16:43:17-03:00",
   "comparaciones": {
     "22487-QABC42": {
       "ahorro_porcentaje": 56.4,
       "cantidad_referencias": 5,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-16T13:00:58-03:00",
+      "observado": "2026-12-16T17:23:58-03:00",
       "precio_centavos": 14995000,
       "referencia_centavos": 34372350,
       "referencia_tienda": "Promedio de 5 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/",
       "referencias": [
         {
-          "observado": "2026-12-17T05:05:51-03:00",
+          "observado": "2026-12-17T11:16:27-03:00",
           "precio_centavos": 29700000,
           "tienda": "VentaConcretada",
           "url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/"
         },
         {
-          "observado": "2026-12-17T08:56:33-03:00",
+          "observado": "2026-12-17T12:51:35-03:00",
           "precio_centavos": 29999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-moto-g15-4gb-128gb-sunrise-orange-xt2521-na-990219998/"
@@ -36,7 +36,7 @@
           "url": "https://www.icasahogar.com.ar/celulares/16682-celular-motorola-moto-g15-sunrise-orange-4gb-ram-128gb.html"
         },
         {
-          "observado": "2026-12-16T13:00:58-03:00",
+          "observado": "2026-12-17T09:44:45-03:00",
           "precio_centavos": 39950000,
           "tienda": "Millenium Electro",
           "url": "https://milleniumelectrodomestico.mitiendanube.com/productos/celular-motorola-moto-g15-4-128-gb/"
@@ -45,23 +45,29 @@
       "tipo": "modelo"
     },
     "22489-4S7VTY": {
-      "ahorro_porcentaje": 62.0,
-      "cantidad_referencias": 6,
+      "ahorro_porcentaje": 62.8,
+      "cantidad_referencias": 8,
       "fuente": "SoloPrecio",
       "observado": "2026-12-16T17:24:52-03:00",
       "precio_centavos": 36500000,
-      "referencia_centavos": 96041880,
-      "referencia_tienda": "Promedio de 6 tiendas",
+      "referencia_centavos": 98041385,
+      "referencia_tienda": "Promedio de 8 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/samsung-galaxy-a36-5g-256gb-8ram/",
       "referencias": [
         {
-          "observado": "2026-12-17T05:15:56-03:00",
+          "observado": "2026-12-17T11:16:33-03:00",
           "precio_centavos": 67700000,
           "tienda": "VentaConcretada",
           "url": "https://www.ventaconcretada.com/producto/samsung-galaxy-a36-5g-256gb-8ram/"
         },
         {
-          "observado": "2026-12-17T05:37:06-03:00",
+          "observado": "2026-12-17T10:47:19-03:00",
+          "precio_centavos": 69899900,
+          "tienda": "Cordoba Digital",
+          "url": "https://www.cordobadigital.net/producto/samsung-galaxy-a36-5g-8gb-256gb"
+        },
+        {
+          "observado": "2026-12-17T12:42:16-03:00",
           "precio_centavos": 79999900,
           "tienda": "Coto Digital",
           "url": "https://www.coto.com.ar/productos/celular-libre-samsung-a36-5g-6-7-8-gb-ram-256-gb-blanco/_/R-00604612-00604612-200"
@@ -73,65 +79,71 @@
           "url": "https://www.electromisiones.com.ar/telefonos_celulares_libres/25415-celular_samsung_galaxy_a36_5g_8gb_ram_256gb_negro.html"
         },
         {
-          "observado": "2026-12-16T23:12:21-03:00",
+          "observado": "2026-12-17T12:48:05-03:00",
           "precio_centavos": 105279900,
           "tienda": "Oscar Barbieri",
           "url": "https://www.oscarbarbieri.com/celular-samsung-a36-5g-lavander-octa-8gb-256gb-pantalla-6-8"
         },
         {
-          "observado": "2026-12-17T05:42:43-03:00",
+          "observado": "2026-12-17T12:49:17-03:00",
           "precio_centavos": 110299900,
           "tienda": "Previsora del Paraná",
           "url": "https://tienda.previsoradelparana.com/celular-galaxy-a36-awesome-black-5g-8gb-ram-256gb-rom---samsung-sm-a366ezkfaro/p"
         },
         {
-          "observado": "2026-12-17T08:56:33-03:00",
+          "observado": "2026-12-17T12:51:35-03:00",
           "precio_centavos": 130842888,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/smartphone-samsung-galaxy-a36-5g-ai-256-gb-8-gb-de-ram-23221593/"
+        },
+        {
+          "observado": "2026-12-17T12:50:38-03:00",
+          "precio_centavos": 138179900,
+          "tienda": "Provincia Compras",
+          "url": "https://www.provinciacompras.com.ar/celular-libre-a36-8-gb-ram-almacenamiento-256-gb-samsung-sm-a366ezafaro-5g-awesome-white-296548/p"
         }
       ],
       "tipo": "modelo"
     },
     "22489-PERMWQ": {
-      "ahorro_porcentaje": 48.1,
+      "ahorro_porcentaje": 49.4,
       "cantidad_referencias": 6,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-16T12:55:52-03:00",
+      "observado": "2026-12-16T17:27:06-03:00",
       "precio_centavos": 19950000,
-      "referencia_centavos": 38472991,
+      "referencia_centavos": 39464658,
       "referencia_tienda": "Promedio de 6 tiendas",
-      "referencia_url": "https://www.alegio.com.ar/productos/samsung-galaxy-a17-lte-a175-128gb-4gb-ram-gris-u1lsx/",
+      "referencia_url": "https://www.alegio.com.ar/productos/samsung-galaxy-a17-lte-a175-128gb-4gb-ram-negro-1jbh9/",
       "referencias": [
         {
-          "observado": "2026-12-16T12:55:52-03:00",
+          "observado": "2026-12-17T09:39:46-03:00",
           "precio_centavos": 35869915,
           "tienda": "Alegio",
-          "url": "https://www.alegio.com.ar/productos/samsung-galaxy-a17-lte-a175-128gb-4gb-ram-gris-u1lsx/"
+          "url": "https://www.alegio.com.ar/productos/samsung-galaxy-a17-lte-a175-128gb-4gb-ram-negro-1jbh9/"
         },
         {
-          "observado": "2026-12-16T14:06:27-03:00",
+          "observado": "2026-12-17T10:47:05-03:00",
           "precio_centavos": 36499900,
           "tienda": "Cordoba Digital",
           "url": "https://www.cordobadigital.net/producto/samsung-galaxy-a17-128gb-4gb"
         },
         {
-          "observado": "2026-12-17T05:40:25-03:00",
-          "precio_centavos": 36549915,
-          "tienda": "Naldo",
-          "url": "https://www.naldo.com.ar/galaxy-a17-light-blue-4-128gb-6-7--407038/p"
-        },
-        {
-          "observado": "2026-12-17T05:36:06-03:00",
+          "observado": "2026-12-17T12:41:12-03:00",
           "precio_centavos": 36998318,
           "tienda": "Casa Silvia",
           "url": "https://www.casasilvia.com/celular-samsung-a17-4gb-128gb-0088141505/p"
         },
         {
-          "observado": "2026-12-17T05:05:45-03:00",
+          "observado": "2026-12-17T11:16:26-03:00",
           "precio_centavos": 39920000,
           "tienda": "LoQuiero",
           "url": "https://loquiero.com.ar/product/samsung-a17-4gb-128gb/"
+        },
+        {
+          "observado": "2026-12-17T12:45:29-03:00",
+          "precio_centavos": 42499915,
+          "tienda": "Naldo",
+          "url": "https://www.naldo.com.ar/galaxy-a17-black-4-128gb-6-7-impo-407035/p"
         },
         {
           "observado": "2026-12-16T17:27:06-03:00",
