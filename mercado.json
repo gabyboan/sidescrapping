@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T17:30:03-03:00",
+  "actualizado": "2026-12-18T20:54:14-03:00",
   "comparaciones": {
     "soloprecio:017118d73718c55aae6d": {
       "ahorro_porcentaje": 22.3,
@@ -1491,13 +1491,13 @@
       "tipo": "modelo"
     },
     "soloprecio:e1918477f74d9cec41e7": {
-      "ahorro_porcentaje": 27.5,
-      "cantidad_referencias": 6,
+      "ahorro_porcentaje": 24.8,
+      "cantidad_referencias": 5,
       "fuente": "SoloPrecio",
       "observado": "2026-12-18T13:44:43-03:00",
       "precio_centavos": 67799900,
-      "referencia_centavos": 93494950,
-      "referencia_tienda": "Promedio de 6 tiendas",
+      "referencia_centavos": 90193960,
+      "referencia_tienda": "Promedio de 5 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/motorola-edge-60-fusion-5g-256gb-12gb/",
       "referencias": [
         {
@@ -1523,12 +1523,6 @@
           "precio_centavos": 104999900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-edge-60-fusion-slim-256gb-12gb-ram-libre-5g-296942/p"
-        },
-        {
-          "observado": "2026-12-18T15:24:04-03:00",
-          "precio_centavos": 109999900,
-          "tienda": "Fravega",
-          "url": "https://www.fravega.com/p/celular-motorola-edge-60-fusion-slim-256gb-12gb-ram-libre-5g-22700091/"
         },
         {
           "observado": "2026-12-18T13:44:43-03:00",
@@ -1976,7 +1970,7 @@
       "comercio": "Fravega",
       "disponible": true,
       "foto": "https://images.fravega.com/f500/3c91edf8b05311db48ccb6bb958f3701.jpg",
-      "observado_tienda": "2026-12-18T15:23:31-03:00",
+      "observado_tienda": "2026-12-18T17:12:26-03:00",
       "origen": "Fravega",
       "precio_centavos": 39999900,
       "precio_vigente_centavos": 39999900,
@@ -1988,7 +1982,7 @@
       "codigo": "soloprecio:a4e722d9552907758ad0",
       "comercio": "Smarts",
       "disponible": true,
-      "foto": "https://www.novogar.com.ar/Image/0/700_700-XT-26251-128-GR_1.webp",
+      "foto": "https://fotos.soloprecio.com.ar/fotos/840d08cd36a7678b_800.webp?o=https%3A%2F%2Fwww%2Enovogar%2Ecom%2Ear%2FImage%2F0%2F700_700-XT-26251-128-GR_1%2Ewebp",
       "observado_tienda": "2026-12-18T14:37:27-03:00",
       "origen": "Smarts",
       "precio_centavos": 40852100,
@@ -2092,7 +2086,7 @@
       "codigo": "soloprecio:34912cf037314d37410c",
       "comercio": "VentaConcretada",
       "disponible": true,
-      "foto": "https://www.novogar.com.ar/Image/0/700_700-XT-26213-256-AZ_1.webp",
+      "foto": "https://fotos.soloprecio.com.ar/fotos/31f737522544748f_800.webp?o=https%3A%2F%2Fwww%2Enovogar%2Ecom%2Ear%2FImage%2F0%2F700_700-XT-26213-256-AZ_1%2Ewebp",
       "observado_tienda": "2026-12-18T14:39:41-03:00",
       "origen": "VentaConcretada",
       "precio_centavos": 54700000,
@@ -2105,7 +2099,7 @@
       "codigo": "soloprecio:7d430cda397b06656bd3",
       "comercio": "VentaConcretada",
       "disponible": true,
-      "foto": "https://images.fravega.com/f500/3a227299b8cb997088f5b045ad800523.jpg",
+      "foto": "https://fotos.soloprecio.com.ar/fotos/b5afee7d53469389_800.webp?o=https%3A%2F%2Fimages%2Efravega%2Ecom%2Ff500%2F3a227299b8cb997088f5b045ad800523%2Ejpg",
       "observado_tienda": "2026-12-18T14:39:36-03:00",
       "origen": "VentaConcretada",
       "precio_centavos": 59700000,
@@ -2144,7 +2138,7 @@
       "codigo": "soloprecio:2d63c2d6a25ff5defe5d",
       "comercio": "VentaConcretada",
       "disponible": true,
-      "foto": "https://6weoa5xmoylnh9pt.public.blob.vercel-storage.com/productos/motorola-moto-edge-70-fusion-5g-256-gb-8-gb-ram-999b3972eeef5882282e47a0.webp",
+      "foto": "https://fotos.soloprecio.com.ar/fotos/653f24efdb15113b_800.webp?o=https%3A%2F%2F6weoa5xmoylnh9pt%2Epublic%2Eblob%2Evercel-storage%2Ecom%2Fproductos%2Fmotorola-moto-edge-70-fusion-5g-256-gb-8-gb-ram-999b3972eeef5882282e47a0%2Ewebp",
       "observado_tienda": "2026-12-18T14:39:41-03:00",
       "origen": "VentaConcretada",
       "precio_centavos": 74700000,
@@ -2183,7 +2177,7 @@
       "codigo": "soloprecio:14c0e0f7d72876ac5444",
       "comercio": "BigPoint Computación",
       "disponible": true,
-      "foto": "https://acdn-us.mitiendanube.com/stores/007/134/468/products/sam-a37-256-5g_1-69661882f05777f15117833487217579-480-0.webp",
+      "foto": "https://fotos.soloprecio.com.ar/fotos/a019fadd36a415ce_800.webp?o=https%3A%2F%2Facdn-us%2Emitiendanube%2Ecom%2Fstores%2F007%2F134%2F468%2Fproducts%2Fsam-a37-256-5g_1-69661882f05777f15117833487217579-480-0%2Ewebp",
       "observado_tienda": "2026-12-18T14:39:57-03:00",
       "origen": "BigPoint Computación",
       "precio_centavos": 76489000,
@@ -2235,7 +2229,7 @@
       "codigo": "soloprecio:59a64fc60e86bf0a7a38",
       "comercio": "VentaConcretada",
       "disponible": true,
-      "foto": "https://6weoa5xmoylnh9pt.public.blob.vercel-storage.com/productos/samsung-galaxy-a57-5g-256-gb-8-gb-ram-36561db2a47a158856dae234.webp",
+      "foto": "https://fotos.soloprecio.com.ar/fotos/851285bb9c9a36b5_800.webp?o=https%3A%2F%2F6weoa5xmoylnh9pt%2Epublic%2Eblob%2Evercel-storage%2Ecom%2Fproductos%2Fsamsung-galaxy-a57-5g-256-gb-8-gb-ram-36561db2a47a158856dae234%2Ewebp",
       "observado_tienda": "2026-12-18T14:39:36-03:00",
       "origen": "VentaConcretada",
       "precio_centavos": 87700000,
