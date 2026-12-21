@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-20T19:20:17-03:00",
+  "actualizado": "2026-12-20T22:34:13-03:00",
   "comparaciones": {
     "22487-QABC42": {
-      "ahorro_porcentaje": 58.8,
-      "cantidad_referencias": 5,
+      "ahorro_porcentaje": 54.5,
+      "cantidad_referencias": 4,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-20T06:10:35-03:00",
+      "observado": "2026-12-20T10:06:43-03:00",
       "precio_centavos": 14995000,
-      "referencia_centavos": 36368346,
-      "referencia_tienda": "Promedio de 5 tiendas",
+      "referencia_centavos": 32985458,
+      "referencia_tienda": "Promedio de 4 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/",
       "referencias": [
         {
@@ -18,13 +18,13 @@
           "url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/"
         },
         {
-          "observado": "2026-12-20T15:53:43-03:00",
+          "observado": "2026-12-20T17:37:10-03:00",
           "precio_centavos": 29999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-moto-g15-4gb-128gb-sunrise-orange-xt2521-na-990219998/"
         },
         {
-          "observado": "2026-12-20T06:10:35-03:00",
+          "observado": "2026-12-20T16:51:15-03:00",
           "precio_centavos": 32291931,
           "tienda": "Tienda Galicia",
           "url": "https://tienda.galicia.ar/telefonia/447873-celular-motorola-moto-g15-4gb-128gb-iguana-green-pb6d0034ar.html"
@@ -34,24 +34,18 @@
           "precio_centavos": 39950000,
           "tienda": "Millenium Electro",
           "url": "https://milleniumelectrodomestico.mitiendanube.com/productos/celular-motorola-moto-g15-4-128-gb/"
-        },
-        {
-          "observado": "2026-12-20T15:48:32-03:00",
-          "precio_centavos": 49899900,
-          "tienda": "Icasa Hogar",
-          "url": "https://www.icasahogar.com.ar/celulares/16682-celular-motorola-moto-g15-sunrise-orange-4gb-ram-128gb.html"
         }
       ],
       "tipo": "modelo"
     },
     "22489-4S7VTY": {
-      "ahorro_porcentaje": 63.0,
-      "cantidad_referencias": 7,
+      "ahorro_porcentaje": 64.1,
+      "cantidad_referencias": 6,
       "fuente": "SoloPrecio",
       "observado": "2026-12-19T21:59:17-03:00",
       "precio_centavos": 36500000,
-      "referencia_centavos": 98568913,
-      "referencia_tienda": "Promedio de 7 tiendas",
+      "referencia_centavos": 101663748,
+      "referencia_tienda": "Promedio de 6 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/samsung-galaxy-a36-5g-256gb-8ram/",
       "referencias": [
         {
@@ -65,12 +59,6 @@
           "precio_centavos": 69899900,
           "tienda": "Cordoba Digital",
           "url": "https://www.cordobadigital.net/producto/samsung-galaxy-a36-5g-8gb-256gb"
-        },
-        {
-          "observado": "2026-12-20T15:42:09-03:00",
-          "precio_centavos": 79999900,
-          "tienda": "Coto Digital",
-          "url": "https://www.coto.com.ar/productos/celular-libre-samsung-a36-5g-6-7-8-gb-ram-256-gb-negro/_/R-00604606-00604606-200"
         },
         {
           "observado": "2026-12-20T06:25:13-03:00",
@@ -91,7 +79,7 @@
           "url": "https://www.provinciacompras.com.ar/celular-libre-a36-8-gb-ram-almacenamiento-256-gb-samsung-sm-a366ezafaro-5g-awesome-white-296548/p"
         },
         {
-          "observado": "2026-12-20T15:53:43-03:00",
+          "observado": "2026-12-20T17:40:07-03:00",
           "precio_centavos": 130842888,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/smartphone-samsung-galaxy-a36-5g-ai-256-gb-8-gb-de-ram-23221593/"
@@ -103,7 +91,7 @@
       "ahorro_porcentaje": 49.4,
       "cantidad_referencias": 6,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-19T17:57:08-03:00",
+      "observado": "2026-12-19T21:59:09-03:00",
       "precio_centavos": 19950000,
       "referencia_centavos": 39464658,
       "referencia_tienda": "Promedio de 6 tiendas",
@@ -140,7 +128,7 @@
           "url": "https://www.naldo.com.ar/galaxy-a17-black-4-128gb-6-7-impo-407035/p"
         },
         {
-          "observado": "2026-12-19T17:57:08-03:00",
+          "observado": "2026-12-20T16:48:01-03:00",
           "precio_centavos": 44999900,
           "tienda": "MGM Store",
           "url": "https://www.mgmstore.com.ar/Samsung-Galaxy-A17-128GB-4GB"
