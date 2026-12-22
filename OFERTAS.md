@@ -7,5 +7,5 @@ Los precios pueden cambiar y SoloPrecio no incluye todas las tiendas. Revisá st
 - 22487-YB2EES: producto no disponible actualmente en el catálogo.
 - 22489-PERMWQ: producto no disponible actualmente en el catálogo.
 - 22489-4S7VTY: producto no disponible actualmente en el catálogo.
-- [Motorola G15 4/128GB](https://sidecompras.com.ar/#/producto/22487-QABC42) — Maxicel's - Promo Fiestas: **$149.950,00**. [Referencia en VentaConcretada](https://www.ventaconcretada.com/producto/motorola-g15-128gb/), relevada por SoloPrecio: **$297.000,00** (lectura 2026-12-21T08:45, hora argentina). Diferencia: **49.5%**. Cumple el criterio de oferta. Precio anunciado con bonificación en el resumen; sujeto a condiciones y elegibilidad.
+- [Motorola G15 4/128GB](https://sidecompras.com.ar/#/producto/22487-QABC42) — Maxicel's - Promo Fiestas: **$149.950,00**. [Referencia en VentaConcretada](https://www.ventaconcretada.com/producto/motorola-g15-128gb/), relevada por SoloPrecio: **$297.000,00** (lectura 2026-12-22T04:16, hora argentina). Diferencia: **49.5%**. Cumple el criterio de oferta. Precio anunciado con bonificación en el resumen; sujeto a condiciones y elegibilidad.
 - Motorola G17 4/128GB: comparación temporalmente no disponible.
