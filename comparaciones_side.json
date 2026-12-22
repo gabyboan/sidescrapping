@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-21T14:53:33-03:00",
+  "actualizado": "2026-12-21T21:28:41-03:00",
   "comparaciones": {
     "22487-QABC42": {
-      "ahorro_porcentaje": 58.8,
+      "ahorro_porcentaje": 56.4,
       "cantidad_referencias": 5,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-21T06:13:34-03:00",
+      "observado": "2026-12-21T06:07:13-03:00",
       "precio_centavos": 14995000,
-      "referencia_centavos": 36368346,
+      "referencia_centavos": 34372350,
       "referencia_tienda": "Promedio de 5 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/",
       "referencias": [
@@ -18,28 +18,28 @@
           "url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/"
         },
         {
-          "observado": "2026-12-21T10:51:08-03:00",
+          "observado": "2026-12-21T19:47:27-03:00",
           "precio_centavos": 29999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-moto-g15-4gb-128gb-sunrise-orange-xt2521-na-990219998/"
         },
         {
-          "observado": "2026-12-21T06:13:34-03:00",
+          "observado": "2026-12-21T16:31:46-03:00",
           "precio_centavos": 32291931,
           "tienda": "Tienda Galicia",
           "url": "https://tienda.galicia.ar/telefonia/447873-celular-motorola-moto-g15-4gb-128gb-iguana-green-pb6d0034ar.html"
+        },
+        {
+          "observado": "2026-12-21T06:07:13-03:00",
+          "precio_centavos": 39919920,
+          "tienda": "Icasa Hogar",
+          "url": "https://www.icasahogar.com.ar/celulares/16682-celular-motorola-moto-g15-sunrise-orange-4gb-ram-128gb.html"
         },
         {
           "observado": "2026-12-21T09:32:54-03:00",
           "precio_centavos": 39950000,
           "tienda": "Millenium Electro",
           "url": "https://milleniumelectrodomestico.mitiendanube.com/productos/celular-motorola-moto-g15-4-128-gb/"
-        },
-        {
-          "observado": "2026-12-21T09:47:23-03:00",
-          "precio_centavos": 49899900,
-          "tienda": "Icasa Hogar",
-          "url": "https://www.icasahogar.com.ar/celulares/16682-celular-motorola-moto-g15-sunrise-orange-4gb-ram-128gb.html"
         }
       ],
       "tipo": "modelo"
