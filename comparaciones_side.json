@@ -1,33 +1,33 @@
 {
-  "actualizado": "2026-12-23T12:46:22-03:00",
+  "actualizado": "2026-12-23T18:18:11-03:00",
   "comparaciones": {
     "22487-QABC42": {
-      "ahorro_porcentaje": 56.4,
+      "ahorro_porcentaje": 58.1,
       "cantidad_referencias": 5,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-23T04:01:34-03:00",
+      "observado": "2026-12-23T05:52:59-03:00",
       "precio_centavos": 14995000,
-      "referencia_centavos": 34372350,
+      "referencia_centavos": 35772350,
       "referencia_tienda": "Promedio de 5 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/",
       "referencias": [
         {
-          "observado": "2026-12-23T04:01:34-03:00",
+          "observado": "2026-12-23T09:37:02-03:00",
           "precio_centavos": 29700000,
           "tienda": "VentaConcretada",
           "url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/"
-        },
-        {
-          "observado": "2026-12-23T07:25:46-03:00",
-          "precio_centavos": 29999900,
-          "tienda": "Fravega",
-          "url": "https://www.fravega.com/p/celular-motorola-moto-g15-4gb-128gb-sunrise-orange-xt2521-na-990219998/"
         },
         {
           "observado": "2026-12-23T06:44:18-03:00",
           "precio_centavos": 32291931,
           "tienda": "Tienda Galicia",
           "url": "https://tienda.galicia.ar/telefonia/447873-celular-motorola-moto-g15-4gb-128gb-iguana-green-pb6d0034ar.html"
+        },
+        {
+          "observado": "2026-12-23T14:12:41-03:00",
+          "precio_centavos": 36999900,
+          "tienda": "Fravega",
+          "url": "https://www.fravega.com/p/celular-motorola-g15-128gb-4gb-verde-990295682/"
         },
         {
           "observado": "2026-12-23T06:38:13-03:00",
