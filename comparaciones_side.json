@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-22T17:50:57-03:00",
+  "actualizado": "2026-12-22T22:20:34-03:00",
   "comparaciones": {
     "22487-QABC42": {
-      "ahorro_porcentaje": 59.9,
-      "cantidad_referencias": 5,
+      "ahorro_porcentaje": 61.2,
+      "cantidad_referencias": 4,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-21T06:07:13-03:00",
+      "observado": "2026-12-22T14:10:41-03:00",
       "precio_centavos": 14995000,
-      "referencia_centavos": 37378150,
-      "referencia_tienda": "Promedio de 5 tiendas",
+      "referencia_centavos": 38649705,
+      "referencia_tienda": "Promedio de 4 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/",
       "referencias": [
         {
@@ -18,13 +18,7 @@
           "url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/"
         },
         {
-          "observado": "2026-12-22T01:42:06-03:00",
-          "precio_centavos": 32291931,
-          "tienda": "Tienda Galicia",
-          "url": "https://tienda.galicia.ar/telefonia/447873-celular-motorola-moto-g15-4gb-128gb-iguana-green-pb6d0034ar.html"
-        },
-        {
-          "observado": "2026-12-21T06:07:13-03:00",
+          "observado": "2026-12-22T16:43:13-03:00",
           "precio_centavos": 39919920,
           "tienda": "Icasa Hogar",
           "url": "https://www.icasahogar.com.ar/celulares/16682-celular-motorola-moto-g15-sunrise-orange-4gb-ram-128gb.html"
@@ -36,7 +30,7 @@
           "url": "https://milleniumelectrodomestico.mitiendanube.com/productos/celular-motorola-moto-g15-4-128-gb/"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 45028900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-moto-g15-xt2521-2-128gb-4gb-282496/p"

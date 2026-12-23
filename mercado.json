@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T17:50:57-03:00",
+  "actualizado": "2026-12-22T22:20:34-03:00",
   "comparaciones": {
     "soloprecio:017118d73718c55aae6d": {
       "ahorro_porcentaje": 20.5,
@@ -24,7 +24,7 @@
           "url": "https://loquiero.com.ar/product/samsung-s26-ultra-12gb-256gb/"
         },
         {
-          "observado": "2026-12-22T16:33:58-03:00",
+          "observado": "2026-12-22T19:17:38-03:00",
           "precio_centavos": 234109900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-samsung-galaxy-s26-ultra-12-256gb-blanco-23342940/"
@@ -48,7 +48,7 @@
           "url": "https://riiing.com.ar/p/celular-samsung-galaxy-s26-ultra-12gb-256gb/"
         },
         {
-          "observado": "2026-12-22T13:42:38-03:00",
+          "observado": "2026-12-22T17:41:28-03:00",
           "precio_centavos": 314518800,
           "tienda": "Pardo",
           "url": "https://www.pardo.com.ar/celular-samsung-galaxy-s26-ultra-6-9-pulgadas-256gb-12gb-ram-200mp-115352/p"
@@ -60,7 +60,7 @@
       "ahorro_porcentaje": 39.0,
       "cantidad_referencias": 2,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-22T13:44:59-03:00",
+      "observado": "2026-12-22T14:10:33-03:00",
       "precio_centavos": 24339900,
       "referencia_centavos": 39919950,
       "referencia_tienda": "Promedio de 2 tiendas",
@@ -73,7 +73,7 @@
           "url": "https://loquiero.com.ar/product/moto-e15-2gb-64gb/"
         },
         {
-          "observado": "2026-12-22T16:33:04-03:00",
+          "observado": "2026-12-22T19:15:23-03:00",
           "precio_centavos": 50599900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/moto-e15-64gb-2gb-ram-dual-sim-23370577/"
@@ -116,19 +116,19 @@
           "url": "https://tecnolobbyx.com/producto/motorola-g15-4gb-256gb/"
         },
         {
-          "observado": "2026-12-22T16:33:10-03:00",
+          "observado": "2026-12-22T19:15:35-03:00",
           "precio_centavos": 63399900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-g15-256gb-4gb-ram-dual-sim-22499855/"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 73765500,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-g15-6-7--fhd--256gb-4gb-helio-g81-orange-edicion-especial-304710/p"
         },
         {
-          "observado": "2026-12-22T01:42:06-03:00",
+          "observado": "2026-12-22T16:49:46-03:00",
           "precio_centavos": 87663330,
           "tienda": "Tienda Galicia",
           "url": "https://tienda.galicia.ar/telefonia/487177-celular-motorola-g-15-6-7-fhd-256-gb-4-gb-helio-g-81-orange-edicion-especial-7790894901516.html"
@@ -165,7 +165,7 @@
           "url": "https://tecnolobbyx.com/producto/samsung-galaxy-s25-ultra-12-512gb/"
         },
         {
-          "observado": "2026-12-22T13:40:25-03:00",
+          "observado": "2026-12-22T17:40:14-03:00",
           "precio_centavos": 369999900,
           "tienda": "Coppel",
           "url": "https://www.coppel.com.ar/celular-samsung-s25-ultra-12gb-512gb-titanium-black-733891/p"
@@ -174,13 +174,13 @@
       "tipo": "modelo"
     },
     "soloprecio:1ab9930a82dd91557325": {
-      "ahorro_porcentaje": 22.5,
-      "cantidad_referencias": 6,
+      "ahorro_porcentaje": 25.0,
+      "cantidad_referencias": 7,
       "fuente": "SoloPrecio",
       "observado": "2026-12-21T23:09:41-03:00",
       "precio_centavos": 235700000,
-      "referencia_centavos": 304014039,
-      "referencia_tienda": "Promedio de 6 tiendas",
+      "referencia_centavos": 314154876,
+      "referencia_tienda": "Promedio de 7 tiendas",
       "referencia_url": "https://www.cordobadigital.net/producto/samsung-galaxy-s26-ultra-5g-512gb-12gb",
       "referencias": [
         {
@@ -196,7 +196,7 @@
           "url": "https://loquiero.com.ar/product/samsung-s26-ultra-12gb-512gb/"
         },
         {
-          "observado": "2026-12-22T16:34:09-03:00",
+          "observado": "2026-12-22T19:18:29-03:00",
           "precio_centavos": 280269900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/samsung-galaxy-s26-ultra-512-gb-12-gb-camara-cuadruple-azul-23343183/"
@@ -208,13 +208,19 @@
           "url": "https://tecnolobbyx.com/producto/samsung-galaxy-s26-ultra-12-512gb/"
         },
         {
-          "observado": "2026-12-22T13:42:43-03:00",
+          "observado": "2026-12-22T17:41:55-03:00",
           "precio_centavos": 349481032,
           "tienda": "OnCity",
           "url": "https://www.oncity.com/smartphone-samsung-galaxy-s26-ultra-512gb-12gb-ram-159938/p"
         },
         {
-          "observado": "2026-12-22T13:42:38-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
+          "precio_centavos": 374999900,
+          "tienda": "Provincia Compras",
+          "url": "https://www.provinciacompras.com.ar/celular-samsung-galaxy-s26-ultra-5g-512gb-12gb-ram-297021/p"
+        },
+        {
+          "observado": "2026-12-22T17:41:28-03:00",
           "precio_centavos": 392423400,
           "tienda": "Pardo",
           "url": "https://www.pardo.com.ar/smartphone-samsung-galaxy-s26-ultra-512gb-12gb-ram-110952/p"
@@ -233,7 +239,7 @@
       "referencia_url": "https://www.yuhmakhogar.com/celular-samsung-a36-6-7-256gb-8gb-awesome-black-sm-a366ezkfaro-dh2/p",
       "referencias": [
         {
-          "observado": "2026-12-22T13:47:17-03:00",
+          "observado": "2026-12-22T17:44:43-03:00",
           "precio_centavos": 95499000,
           "tienda": "Yuhmak Hogar",
           "url": "https://www.yuhmakhogar.com/celular-samsung-a36-6-7-256gb-8gb-awesome-black-sm-a366ezkfaro-dh2/p"
@@ -245,13 +251,13 @@
           "url": "https://www.oscarbarbieri.com/celular-samsung-a36-5g-lavander-octa-8gb-256gb-pantalla-6-8"
         },
         {
-          "observado": "2026-12-22T13:43:59-03:00",
+          "observado": "2026-12-22T17:42:37-03:00",
           "precio_centavos": 110299900,
           "tienda": "Previsora del Paraná",
           "url": "https://tienda.previsoradelparana.com/celular-galaxy-a36-5g-8gb-ram-256gb-rom-black---samsung-sm-a366ezkflea/p"
         },
         {
-          "observado": "2026-12-22T16:33:34-03:00",
+          "observado": "2026-12-22T19:16:44-03:00",
           "precio_centavos": 130842888,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/smartphone-samsung-galaxy-a36-5g-ai-256-gb-8-gb-de-ram-23221593/"
@@ -307,7 +313,7 @@
           "url": "https://www.cordobadigital.net/producto/motorola-moto-edge-70-fusion-5g-256gb-12gb"
         },
         {
-          "observado": "2026-12-22T01:38:48-03:00",
+          "observado": "2026-12-22T16:46:33-03:00",
           "precio_centavos": 79999900,
           "tienda": "MGM Store",
           "url": "https://www.mgmstore.com.ar/Motorola-Edge-70-Fusion-256GB-8GB"
@@ -325,7 +331,7 @@
           "url": "https://www.alegio.com.ar/productos/motorola-moto-edge-70-fusion-5g-256gb-xt2603-azul-otxuj/"
         },
         {
-          "observado": "2026-12-22T13:41:03-03:00",
+          "observado": "2026-12-22T17:40:03-03:00",
           "precio_centavos": 89999900,
           "tienda": "Novogar",
           "url": "https://www.novogar.com.ar/tienda/telefonia/celulares/android/celular-moto-edge-70-fusion-8gb-256gb-65-camara-50mp"
@@ -337,7 +343,7 @@
           "url": "https://www.casamandrile.com.ar/productos/celular-libre-motorola-edge-70-fusion-8gb-256gb-country-air-wt510/"
         },
         {
-          "observado": "2026-12-22T16:33:25-03:00",
+          "observado": "2026-12-22T19:16:14-03:00",
           "precio_centavos": 91581000,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-edge-70-fusion-5g-256gb-8gb-ram-blue-surf-23326619/"
@@ -349,7 +355,7 @@
           "url": "https://tecnolobbyx.com/producto/motorola-edge-70-fusion-5g-8-256gb/"
         },
         {
-          "observado": "2026-12-22T13:40:25-03:00",
+          "observado": "2026-12-22T17:40:14-03:00",
           "precio_centavos": 109999900,
           "tienda": "Coppel",
           "url": "https://www.coppel.com.ar/celular-motorola-edge-70-fusion-5g-256gb-8gb-ram-pantalla-6-8--poled-country-air-737771/p"
@@ -364,17 +370,17 @@
       "tipo": "modelo"
     },
     "soloprecio:34912cf037314d37410c": {
-      "ahorro_porcentaje": 25.8,
+      "ahorro_porcentaje": 26.3,
       "cantidad_referencias": 10,
       "fuente": "SoloPrecio",
       "observado": "2026-12-21T23:12:09-03:00",
       "precio_centavos": 54700000,
-      "referencia_centavos": 73737426,
+      "referencia_centavos": 74187426,
       "referencia_tienda": "Promedio de 10 tiendas",
       "referencia_url": "https://www.naldo.com.ar/moto-g77-verde-petroleo-8-256gb-6-78--406976-1/p",
       "referencias": [
         {
-          "observado": "2026-12-22T14:11:45-03:00",
+          "observado": "2026-12-22T17:40:12-03:00",
           "precio_centavos": 67999915,
           "tienda": "Naldo",
           "url": "https://www.naldo.com.ar/moto-g77-verde-petroleo-8-256gb-6-78--406976-1/p"
@@ -386,34 +392,28 @@
           "url": "https://catramadohogar.com.ar/tienda/tecnologia/celulares/motorola-g77-5g-256gb-8gb-ram/"
         },
         {
-          "observado": "2026-12-22T01:38:59-03:00",
+          "observado": "2026-12-22T16:46:45-03:00",
           "precio_centavos": 70399912,
           "tienda": "Casa El Gato",
           "url": "https://www.casaelgato.com.ar/smartphones/31233-tel-libre-motorola-g77-8gb-256gb-cafe-xt2621-3.html"
         },
         {
-          "observado": "2026-12-22T13:42:38-03:00",
+          "observado": "2026-12-22T17:41:28-03:00",
           "precio_centavos": 71999910,
           "tienda": "Pardo",
           "url": "https://www.pardo.com.ar/celular-motorola-moto-g77-5g-256gb-8gb-ram-black-olive/p"
         },
         {
-          "observado": "2026-12-22T13:41:03-03:00",
+          "observado": "2026-12-22T17:40:03-03:00",
           "precio_centavos": 72999900,
           "tienda": "Novogar",
           "url": "https://www.novogar.com.ar/tienda/telefonia/celulares/android/celular-moto-g77-8gb-256gb-67-108mp-azul"
         },
         {
-          "observado": "2026-12-22T13:36:53-03:00",
+          "observado": "2026-12-22T17:36:35-03:00",
           "precio_centavos": 74975920,
           "tienda": "Castillo",
           "url": "https://www.castillo.com.ar/tel-celular-libre-motorola-g77-oc-8gb-256gb-108mp-esmerald/p"
-        },
-        {
-          "observado": "2026-12-22T13:44:59-03:00",
-          "precio_centavos": 74999900,
-          "tienda": "Provincia Compras",
-          "url": "https://www.provinciacompras.com.ar/celular-motorola-moto-g77-8-256gb-5g-black-olive-290795/p"
         },
         {
           "observado": "2026-12-22T11:16:34-03:00",
@@ -422,13 +422,19 @@
           "url": "https://www.oscarbarbieri.com/celular-moto-g77-octa-core-6-8-8gb-256gb-esmeralda"
         },
         {
-          "observado": "2026-12-22T13:47:17-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
+          "precio_centavos": 79499900,
+          "tienda": "Provincia Compras",
+          "url": "https://www.provinciacompras.com.ar/celular-motorola-moto-g77-8gb-256gb-black-olive-pbav0006ar-324105/p"
+        },
+        {
+          "observado": "2026-12-22T17:44:43-03:00",
           "precio_centavos": 79999000,
           "tienda": "Yuhmak Hogar",
           "url": "https://www.yuhmakhogar.com/celular-motorola-g77-8-256gb-black-olive-cafe-pbav0006ar-dh2/p"
         },
         {
-          "observado": "2026-12-22T14:12:13-03:00",
+          "observado": "2026-12-22T17:38:15-03:00",
           "precio_centavos": 79999900,
           "tienda": "Cetrogar",
           "url": "https://www.cetrogar.com.ar/celular-motorola-g77-pantone-black-olive-6-78-5g-256gb-8gb-te3470/p"
@@ -437,13 +443,13 @@
       "tipo": "modelo"
     },
     "soloprecio:518fa87c09f2338383df": {
-      "ahorro_porcentaje": 24.5,
-      "cantidad_referencias": 5,
+      "ahorro_porcentaje": 26.2,
+      "cantidad_referencias": 6,
       "fuente": "SoloPrecio",
       "observado": "2026-12-22T11:16:34-03:00",
       "precio_centavos": 39999900,
-      "referencia_centavos": 53001920,
-      "referencia_tienda": "Promedio de 5 tiendas",
+      "referencia_centavos": 54168250,
+      "referencia_tienda": "Promedio de 6 tiendas",
       "referencia_url": "https://www.oscarbarbieri.com/celular-motorola-g37-azul-octa-4gb-128gb",
       "referencias": [
         {
@@ -453,25 +459,31 @@
           "url": "https://www.oscarbarbieri.com/celular-motorola-g37-azul-octa-4gb-128gb"
         },
         {
-          "observado": "2026-12-22T13:42:43-03:00",
+          "observado": "2026-12-22T17:41:55-03:00",
           "precio_centavos": 49999900,
           "tienda": "OnCity",
           "url": "https://www.oncity.com/celular-motorola-moto-g37-xt2625-13-5g-4-gb-128-gb-pantone-nautical-blue-159081/p"
         },
         {
-          "observado": "2026-12-22T13:39:08-03:00",
+          "observado": "2026-12-22T17:38:30-03:00",
           "precio_centavos": 49999900,
           "tienda": "Hendel",
           "url": "https://www.hendel.com/moto-g37-4-128gb-moto-azul.html"
         },
         {
-          "observado": "2026-12-22T13:36:31-03:00",
+          "observado": "2026-12-22T17:35:57-03:00",
           "precio_centavos": 55970900,
           "tienda": "Casa Silvia",
           "url": "https://www.casasilvia.com/celular-motorola-g37-4gb-128gb-0088132367/p"
         },
         {
-          "observado": "2026-12-22T13:47:17-03:00",
+          "observado": "2026-12-22T17:40:14-03:00",
+          "precio_centavos": 59999900,
+          "tienda": "Coppel",
+          "url": "https://www.coppel.com.ar/celular-motorola-moto-g37-5g-128gb-4gb-ram-pantalla-6-7--120hz-camara-50mp-nfc-azul-nautico-737925/p"
+        },
+        {
+          "observado": "2026-12-22T17:44:43-03:00",
           "precio_centavos": 61539000,
           "tienda": "Yuhmak Hogar",
           "url": "https://www.yuhmakhogar.com/celular-motorola-g37-4-128gb-nautical-azul-pbef0018ar-dh2/p"
@@ -496,7 +508,7 @@
           "url": "https://loquiero.com.ar/product/moto-edge-70-5g-8gb-256gb/"
         },
         {
-          "observado": "2026-12-22T01:38:48-03:00",
+          "observado": "2026-12-22T16:46:33-03:00",
           "precio_centavos": 89999900,
           "tienda": "MGM Store",
           "url": "https://www.mgmstore.com.ar/Motorola-Edge-70-256GB-8GB"
@@ -523,12 +535,12 @@
       "tipo": "modelo"
     },
     "soloprecio:59a64fc60e86bf0a7a38": {
-      "ahorro_porcentaje": 24.3,
+      "ahorro_porcentaje": 27.7,
       "cantidad_referencias": 7,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-21T06:08:44-03:00",
+      "observado": "2026-12-21T23:13:56-03:00",
       "precio_centavos": 87700000,
-      "referencia_centavos": 115857539,
+      "referencia_centavos": 121311861,
       "referencia_tienda": "Promedio de 7 tiendas",
       "referencia_url": "https://loquiero.com.ar/product/samsung-a57-5g-8gb-256gb/",
       "referencias": [
@@ -545,34 +557,34 @@
           "url": "https://www.casamandrile.com.ar/productos/celular-libre-samsung-a57-5g-8gb-256gb-azul-1lnca/"
         },
         {
-          "observado": "2026-12-22T13:41:03-03:00",
+          "observado": "2026-12-22T17:40:03-03:00",
           "precio_centavos": 109999900,
           "tienda": "Novogar",
           "url": "https://www.novogar.com.ar/tienda/telefonia/celulares/android/celular-samsung-galaxy-a57-lila-5g-67-8gb256gb-5000-mah"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
-          "precio_centavos": 114999900,
-          "tienda": "Provincia Compras",
-          "url": "https://www.provinciacompras.com.ar/celular-samsung-galaxy-a57-5g-256gb-8gb-305572/p"
-        },
-        {
-          "observado": "2026-12-22T16:33:31-03:00",
+          "observado": "2026-12-22T19:16:38-03:00",
           "precio_centavos": 116863400,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/samsung-galaxy-a57-5g-dual-sim-256gb-8gb-ram-awesome-gray-23146875/"
         },
         {
-          "observado": "2026-12-21T06:08:44-03:00",
-          "precio_centavos": 124999740,
-          "tienda": "Electro Misiones",
-          "url": "https://www.electromisiones.com.ar/telefonos_celulares_libres/27709-celular_samsung_galaxy_a57_5g_8gb_ram_256gb_gris_claro.html"
-        },
-        {
-          "observado": "2026-12-22T01:39:08-03:00",
+          "observado": "2026-12-22T16:46:56-03:00",
           "precio_centavos": 131999912,
           "tienda": "Casa El Gato",
           "url": "https://www.casaelgato.com.ar/smartphones/31619-a576-telcel-libre-samsung-galaxy-a57-8gb-256gb-violeta.html"
+        },
+        {
+          "observado": "2026-12-21T23:13:56-03:00",
+          "precio_centavos": 136000000,
+          "tienda": "LobbyX (Tecno LobbyX)",
+          "url": "https://tecnolobbyx.com/producto/samsung-galaxy-a57-5g-8-256gb/"
+        },
+        {
+          "observado": "2026-12-22T17:37:50-03:00",
+          "precio_centavos": 142179900,
+          "tienda": "D'Ricco",
+          "url": "https://www.dricco.com.ar/celular-samsung-a57-8gb-256gb-azul-/p"
         }
       ],
       "tipo": "modelo"
@@ -581,20 +593,20 @@
       "ahorro_porcentaje": 40.4,
       "cantidad_referencias": 2,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-22T01:38:48-03:00",
+      "observado": "2026-12-22T16:46:33-03:00",
       "precio_centavos": 69999900,
       "referencia_centavos": 117399900,
       "referencia_tienda": "Promedio de 2 tiendas",
       "referencia_url": "https://www.provinciacompras.com.ar/celular-motorola-edge-50-5g-12gb-256gb-gris-pb2t0041ar-322463/p",
       "referencias": [
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 114799900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-edge-50-5g-12gb-256gb-gris-pb2t0041ar-322463/p"
         },
         {
-          "observado": "2026-12-22T16:33:31-03:00",
+          "observado": "2026-12-22T19:16:38-03:00",
           "precio_centavos": 119999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-edge-50-5g-12gb-256gb-gris-pb2t0041ar-990295707/"
@@ -619,19 +631,19 @@
           "url": "https://loquiero.com.ar/product/samsung-a06-4gb-64gb/"
         },
         {
-          "observado": "2026-12-22T13:43:59-03:00",
+          "observado": "2026-12-22T17:42:37-03:00",
           "precio_centavos": 31989900,
           "tienda": "Previsora del Paraná",
           "url": "https://tienda.previsoradelparana.com/celular-galaxy-a06-black-4gb-ram-64gb-rom/p"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 35292900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-samsung-a06-4gb-|-64gb-272931/p"
         },
         {
-          "observado": "2026-12-22T16:33:01-03:00",
+          "observado": "2026-12-22T19:15:02-03:00",
           "precio_centavos": 42900000,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-samsung-galaxy-a06-64gb-4gb-dual-sim-22108887/"
@@ -662,7 +674,7 @@
           "url": "https://loquiero.com.ar/product/samsung-s26-12gb-512gb/"
         },
         {
-          "observado": "2026-12-22T16:33:58-03:00",
+          "observado": "2026-12-22T19:17:38-03:00",
           "precio_centavos": 233344900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/samsung-galaxy-s26-5g-512gb-12gb-%E2%80%93-white-22853048/"
@@ -680,19 +692,19 @@
           "url": "https://riiing.com.ar/p/celular-samsung-galaxy-s26-12gb-512gb/"
         },
         {
-          "observado": "2026-12-22T13:43:19-03:00",
+          "observado": "2026-12-22T17:42:31-03:00",
           "precio_centavos": 262999900,
           "tienda": "Rodo",
           "url": "https://www.rodo.com.ar/celular-samsung-galaxy-s26-5g-12-512gb-black.html"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 278999900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-samsung-galaxy-s26-5g-512gb-12gb-ram-297022/p"
         },
         {
-          "observado": "2026-12-22T13:42:43-03:00",
+          "observado": "2026-12-22T17:41:55-03:00",
           "precio_centavos": 282999900,
           "tienda": "OnCity",
           "url": "https://www.oncity.com/samsung-galaxy-s26-5g-512gb-12gb-ram-6-3-pulgadas-155638/p"
@@ -704,7 +716,7 @@
           "url": "https://www.oscarbarbieri.com/celular-samsung-s26-negro-octa-12gb-512gb-6-3-an16"
         },
         {
-          "observado": "2026-12-22T13:42:38-03:00",
+          "observado": "2026-12-22T17:41:28-03:00",
           "precio_centavos": 288697500,
           "tienda": "Pardo",
           "url": "https://www.pardo.com.ar/celular-samsung-galaxy-s26-512gb-12gb-ram-pantalla-6-3-pulgadas-amoled-blanco-115136/p"
@@ -713,23 +725,17 @@
       "tipo": "modelo"
     },
     "soloprecio:765605ca1e80d012e227": {
-      "ahorro_porcentaje": 24.4,
-      "cantidad_referencias": 4,
+      "ahorro_porcentaje": 28.7,
+      "cantidad_referencias": 3,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-21T06:07:13-03:00",
+      "observado": "2026-12-22T14:10:41-03:00",
       "precio_centavos": 29700000,
-      "referencia_centavos": 39297688,
-      "referencia_tienda": "Promedio de 4 tiendas",
-      "referencia_url": "https://tienda.galicia.ar/telefonia/447873-celular-motorola-moto-g15-4gb-128gb-iguana-green-pb6d0034ar.html",
+      "referencia_centavos": 41632940,
+      "referencia_tienda": "Promedio de 3 tiendas",
+      "referencia_url": "https://www.icasahogar.com.ar/celulares/16682-celular-motorola-moto-g15-sunrise-orange-4gb-ram-128gb.html",
       "referencias": [
         {
-          "observado": "2026-12-22T01:42:06-03:00",
-          "precio_centavos": 32291931,
-          "tienda": "Tienda Galicia",
-          "url": "https://tienda.galicia.ar/telefonia/447873-celular-motorola-moto-g15-4gb-128gb-iguana-green-pb6d0034ar.html"
-        },
-        {
-          "observado": "2026-12-21T06:07:13-03:00",
+          "observado": "2026-12-22T16:43:13-03:00",
           "precio_centavos": 39919920,
           "tienda": "Icasa Hogar",
           "url": "https://www.icasahogar.com.ar/celulares/16682-celular-motorola-moto-g15-sunrise-orange-4gb-ram-128gb.html"
@@ -741,7 +747,7 @@
           "url": "https://milleniumelectrodomestico.mitiendanube.com/productos/celular-motorola-moto-g15-4-128-gb/"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 45028900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-moto-g15-xt2521-2-128gb-4gb-282496/p"
@@ -760,7 +766,7 @@
       "referencia_url": "https://www.fravega.com/p/celular-motorola-moto-edge-70-pro-5g-512gb-12gb-titan-990311321/",
       "referencias": [
         {
-          "observado": "2026-12-22T16:33:40-03:00",
+          "observado": "2026-12-22T19:16:50-03:00",
           "precio_centavos": 149999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-moto-edge-70-pro-5g-512gb-12gb-titan-990311321/"
@@ -772,25 +778,25 @@
           "url": "https://www.cordobadigital.net/producto/motorola-moto-edge-70-pro-5g-512gb-12gb"
         },
         {
-          "observado": "2026-12-22T14:12:13-03:00",
+          "observado": "2026-12-22T17:38:15-03:00",
           "precio_centavos": 159999900,
           "tienda": "Cetrogar",
           "url": "https://www.cetrogar.com.ar/celular-motorola-edge-70-pro-panotne-6-78--12gb-512gb-titan-te3520/p"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 159999900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-edge-70-pro-12gb-512gb-326441/p"
         },
         {
-          "observado": "2026-12-22T13:42:43-03:00",
+          "observado": "2026-12-22T17:41:55-03:00",
           "precio_centavos": 159999900,
           "tienda": "OnCity",
           "url": "https://www.oncity.com/celular-motorola-edge-70-pro-5g-12-gb-512-gb-nfc-dual-sim-pantone-lily-white-157980/p"
         },
         {
-          "observado": "2026-12-22T01:38:48-03:00",
+          "observado": "2026-12-22T16:46:33-03:00",
           "precio_centavos": 159999900,
           "tienda": "MGM Store",
           "url": "https://www.mgmstore.com.ar/Motorola-Edge-70-Pro-512GB-12GB"
@@ -802,7 +808,7 @@
           "url": "https://loquiero.com.ar/product/moto-edge-70-pro-5g-12gb-512gb/"
         },
         {
-          "observado": "2026-12-22T01:42:06-03:00",
+          "observado": "2026-12-22T16:49:46-03:00",
           "precio_centavos": 205999920,
           "tienda": "Tienda Galicia",
           "url": "https://tienda.galicia.ar/telefonia/477807-celular-motorola-edge-70-pro-12-512-gb-blanco-7796962038764.html"
@@ -820,20 +826,20 @@
       "ahorro_porcentaje": 20.7,
       "cantidad_referencias": 2,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-22T01:42:06-03:00",
+      "observado": "2026-12-22T16:49:46-03:00",
       "precio_centavos": 124130931,
       "referencia_centavos": 156549900,
       "referencia_tienda": "Promedio de 2 tiendas",
       "referencia_url": "https://www.provinciacompras.com.ar/celular-motorola-razr-40-256gb-8gb-morado-amatista-paya0022ar-326467/p",
       "referencias": [
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 153099900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-razr-40-256gb-8gb-morado-amatista-paya0022ar-326467/p"
         },
         {
-          "observado": "2026-12-22T16:33:40-03:00",
+          "observado": "2026-12-22T19:16:56-03:00",
           "precio_centavos": 159999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-razr-40-8gb-256gb-gris-mate-paya0019ar-990295617/"
@@ -845,7 +851,7 @@
       "ahorro_porcentaje": 34.3,
       "cantidad_referencias": 8,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-21T06:08:26-03:00",
+      "observado": "2026-12-21T23:13:56-03:00",
       "precio_centavos": 57700000,
       "referencia_centavos": 87824095,
       "referencia_tienda": "Promedio de 8 tiendas",
@@ -858,7 +864,7 @@
           "url": "https://loquiero.com.ar/product/samsung-a17-5g-8gb-256gb/"
         },
         {
-          "observado": "2026-12-22T14:11:45-03:00",
+          "observado": "2026-12-22T17:40:13-03:00",
           "precio_centavos": 73979900,
           "tienda": "Nuevas Hogar",
           "url": "https://www.nuevashogar.com.ar/celular-samsung-a17-5g-256gb-8gb-ram-blue/p"
@@ -870,31 +876,31 @@
           "url": "https://tecnolobbyx.com/producto/samsung-galaxy-a17-5g-8-256gb/"
         },
         {
-          "observado": "2026-12-22T16:33:21-03:00",
+          "observado": "2026-12-22T19:15:59-03:00",
           "precio_centavos": 88990000,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/samsung-a17-5g-256gb-8gb-ram-6-7-pulgadas-22597258/"
         },
         {
-          "observado": "2026-12-22T13:41:03-03:00",
+          "observado": "2026-12-22T17:40:03-03:00",
           "precio_centavos": 90999900,
           "tienda": "Novogar",
           "url": "https://www.novogar.com.ar/tienda/telefonia/celulares/android/celular-samsung-galaxy-a17-8gb-256gb-5g-pantalla-67-gris"
         },
         {
-          "observado": "2026-12-22T14:11:51-03:00",
+          "observado": "2026-12-22T17:40:12-03:00",
           "precio_centavos": 94499910,
           "tienda": "Naldo",
           "url": "https://www.naldo.com.ar/galaxy-a17-5g-gray-8-256gb-6-7--407182/p"
         },
         {
-          "observado": "2026-12-22T13:42:38-03:00",
+          "observado": "2026-12-22T17:41:28-03:00",
           "precio_centavos": 98333200,
           "tienda": "Pardo",
           "url": "https://www.pardo.com.ar/celular-smartphone-samsung-galaxy-a17-5g-256gb-8gb-ram-pantalla-6-7-pulgadas-camara-50mp-bateria-5000-mah-dual-sim-115902/p"
         },
         {
-          "observado": "2026-12-21T06:08:26-03:00",
+          "observado": "2026-12-22T16:44:30-03:00",
           "precio_centavos": 104999850,
           "tienda": "Electro Misiones",
           "url": "https://www.electromisiones.com.ar/telefonos_celulares_libres/27516-celular_samsung_galaxy_a17_5g_8gb_ram_256gb_negro.html"
@@ -919,7 +925,7 @@
           "url": "https://www.ventaconcretada.com/producto/motorola-edge-70-fusion-5g-12gb-256gb/"
         },
         {
-          "observado": "2026-12-22T01:38:48-03:00",
+          "observado": "2026-12-22T16:46:33-03:00",
           "precio_centavos": 84999900,
           "tienda": "MGM Store",
           "url": "https://www.mgmstore.com.ar/Motorola-Edge-70-Fusion-256GB-12GB"
@@ -937,31 +943,31 @@
           "url": "https://loquiero.com.ar/product/moto-edge-70-fusion-5g-12gb-256gb/"
         },
         {
-          "observado": "2026-12-22T14:11:51-03:00",
+          "observado": "2026-12-22T17:40:12-03:00",
           "precio_centavos": 93499915,
           "tienda": "Naldo",
           "url": "https://www.naldo.com.ar/moto-edge70-fusion-5g-azul-12-256gb-407209/p"
         },
         {
-          "observado": "2026-12-22T01:39:17-03:00",
+          "observado": "2026-12-22T16:47:06-03:00",
           "precio_centavos": 96799912,
           "tienda": "Casa El Gato",
           "url": "https://www.casaelgato.com.ar/smartphones/31622-tellibre-motorola-edge-70-fusion-xt2605-3-12gb-256gb-pantone-silhouette-azul.html"
         },
         {
-          "observado": "2026-12-22T16:33:28-03:00",
+          "observado": "2026-12-22T19:16:20-03:00",
           "precio_centavos": 105999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-edge-70-fusion-5g-256gb-12gb-ram-country-air-990316223/"
         },
         {
-          "observado": "2026-12-22T14:12:13-03:00",
+          "observado": "2026-12-22T17:38:15-03:00",
           "precio_centavos": 109999900,
           "tienda": "Cetrogar",
           "url": "https://www.cetrogar.com.ar/celular-motorola-edge-70-fusion-12-256-gb-country-air-te3568/p"
         },
         {
-          "observado": "2026-12-22T13:42:43-03:00",
+          "observado": "2026-12-22T17:41:55-03:00",
           "precio_centavos": 109999900,
           "tienda": "OnCity",
           "url": "https://www.oncity.com/celular-motorola-edge-70-fusion-5g-12-gb-256-gb-nfc-dual-sim-country-air-159347/p"
@@ -979,19 +985,19 @@
           "url": "https://tecnolobbyx.com/producto/motorola-edge-70-fusion-5g-12-256gb/"
         },
         {
-          "observado": "2026-12-22T13:31:48-03:00",
+          "observado": "2026-12-22T17:31:43-03:00",
           "precio_centavos": 119648218,
           "tienda": "Getbox",
           "url": "https://www.getbox.com.ar/celular-motorola-edge-70-fusion-256gb-country-air-1/p"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 128499900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-edge-70-fusion-5g-256gb-12gb-ram-348678/p"
         },
         {
-          "observado": "2026-12-22T01:42:06-03:00",
+          "observado": "2026-12-22T16:49:46-03:00",
           "precio_centavos": 145599900,
           "tienda": "Tienda Galicia",
           "url": "https://tienda.galicia.ar/telefonia/485894-celular-motorola-edge-70-fusion-5-g-256-gb-12-gb-ram-country-air-7790894902186.html"
@@ -1003,7 +1009,7 @@
       "ahorro_porcentaje": 31.6,
       "cantidad_referencias": 6,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-22T13:36:12-03:00",
+      "observado": "2026-12-22T14:10:35-03:00",
       "precio_centavos": 174700000,
       "referencia_centavos": 255489937,
       "referencia_tienda": "Promedio de 6 tiendas",
@@ -1022,25 +1028,25 @@
           "url": "https://www.tiendamstore.com/productos/samsung-galaxy-s25-ultra-5g-256gb-12gb-version-global-99ubm/"
         },
         {
-          "observado": "2026-12-22T16:33:55-03:00",
+          "observado": "2026-12-22T19:17:32-03:00",
           "precio_centavos": 216170000,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-samsung-galaxy-s25-ultra-12-256gb-azul-23342976/"
         },
         {
-          "observado": "2026-12-22T13:42:43-03:00",
+          "observado": "2026-12-22T17:41:55-03:00",
           "precio_centavos": 284999900,
           "tienda": "OnCity",
           "url": "https://www.oncity.com/samsung-galaxy-s25-ultra-6-9-5g-256gb-12gb-ram-155639/p"
         },
         {
-          "observado": "2026-12-22T13:36:12-03:00",
+          "observado": "2026-12-22T17:35:50-03:00",
           "precio_centavos": 288999900,
           "tienda": "Bringeri",
           "url": "https://www.bringeri.com.ar/celular-samsung-s25-ultra-12-256gb-silverblue/p"
         },
         {
-          "observado": "2026-12-22T13:40:25-03:00",
+          "observado": "2026-12-22T17:40:14-03:00",
           "precio_centavos": 339999900,
           "tienda": "Coppel",
           "url": "https://www.coppel.com.ar/celular-samsung-s25-ultra-12gb-256gb-titanium-silverblue-734748/p"
@@ -1049,13 +1055,13 @@
       "tipo": "modelo"
     },
     "soloprecio:876551aa49713932f4e9": {
-      "ahorro_porcentaje": 42.5,
-      "cantidad_referencias": 3,
+      "ahorro_porcentaje": 44.3,
+      "cantidad_referencias": 5,
       "fuente": "SoloPrecio",
       "observado": "2026-12-21T23:13:52-03:00",
       "precio_centavos": 39700000,
-      "referencia_centavos": 69009467,
-      "referencia_tienda": "Promedio de 3 tiendas",
+      "referencia_centavos": 71325640,
+      "referencia_tienda": "Promedio de 5 tiendas",
       "referencia_url": "https://tecnolobbyx.com/producto/samsung-galaxy-a17-5g-4-128gb/",
       "referencias": [
         {
@@ -1065,16 +1071,28 @@
           "url": "https://tecnolobbyx.com/producto/samsung-galaxy-a17-5g-4-128gb/"
         },
         {
-          "observado": "2026-12-22T13:42:38-03:00",
+          "observado": "2026-12-22T17:41:28-03:00",
           "precio_centavos": 69458500,
           "tienda": "Pardo",
           "url": "https://www.pardo.com.ar/smartphone-samsung-galaxy-a17-5g-128gb-4gb-ram-6-7-109983/p"
         },
         {
-          "observado": "2026-12-22T16:33:16-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
+          "precio_centavos": 74199900,
+          "tienda": "Provincia Compras",
+          "url": "https://www.provinciacompras.com.ar/celular-samsung-galaxy-a17-128gb-4gb-ram-libre-5g-dual-sim-289101/p"
+        },
+        {
+          "observado": "2026-12-22T19:15:47-03:00",
           "precio_centavos": 75399900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-samsung-galaxy-a17-128gb-4gb-ram-libre-5g-dual-sim-22685156/"
+        },
+        {
+          "observado": "2026-12-22T17:41:55-03:00",
+          "precio_centavos": 75399900,
+          "tienda": "OnCity",
+          "url": "https://www.oncity.com/celular-samsung-galaxy-a17-128gb-4gb-ram-libre-5g-dual-sim---161717/p"
         }
       ],
       "tipo": "modelo"
@@ -1108,7 +1126,7 @@
           "url": "https://tecnolobbyx.com/producto/motorola-moto-g06-4-256gb/"
         },
         {
-          "observado": "2026-12-22T13:42:43-03:00",
+          "observado": "2026-12-22T17:41:55-03:00",
           "precio_centavos": 60699900,
           "tienda": "OnCity",
           "url": "https://www.oncity.com/celular-motorola-g06-256gb-4gb-ram-161710/p"
@@ -1117,17 +1135,23 @@
       "tipo": "modelo"
     },
     "soloprecio:962f3da998127ddae1c2": {
-      "ahorro_porcentaje": 34.4,
-      "cantidad_referencias": 5,
+      "ahorro_porcentaje": 31.3,
+      "cantidad_referencias": 6,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-21T23:13:52-03:00",
+      "observado": "2026-12-21T23:09:45-03:00",
       "precio_centavos": 49700000,
-      "referencia_centavos": 75790240,
-      "referencia_tienda": "Promedio de 5 tiendas",
-      "referencia_url": "https://www.mgmstore.com.ar/Samsung-Galaxy-A17-256GB-8GB",
+      "referencia_centavos": 72325183,
+      "referencia_tienda": "Promedio de 6 tiendas",
+      "referencia_url": "https://www.cordobadigital.net/producto/samsung-galaxy-a17-256gb-8gb",
       "referencias": [
         {
-          "observado": "2026-12-22T01:38:48-03:00",
+          "observado": "2026-12-21T23:09:45-03:00",
+          "precio_centavos": 54999900,
+          "tienda": "Cordoba Digital",
+          "url": "https://www.cordobadigital.net/producto/samsung-galaxy-a17-256gb-8gb"
+        },
+        {
+          "observado": "2026-12-22T16:46:33-03:00",
           "precio_centavos": 59999900,
           "tienda": "MGM Store",
           "url": "https://www.mgmstore.com.ar/Samsung-Galaxy-A17-256GB-8GB"
@@ -1151,7 +1175,7 @@
           "url": "https://tecnolobbyx.com/producto/samsung-galaxy-a17-8-256gb/"
         },
         {
-          "observado": "2026-12-22T13:40:25-03:00",
+          "observado": "2026-12-22T17:40:14-03:00",
           "precio_centavos": 104999900,
           "tienda": "Coppel",
           "url": "https://www.coppel.com.ar/celular-galaxy-a17-samsung-8gb-256gb-azul-734713/p"
@@ -1160,53 +1184,47 @@
       "tipo": "modelo"
     },
     "soloprecio:a4e722d9552907758ad0": {
-      "ahorro_porcentaje": 20.9,
-      "cantidad_referencias": 14,
+      "ahorro_porcentaje": 21.1,
+      "cantidad_referencias": 13,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-22T01:39:28-03:00",
+      "observado": "2026-12-22T11:16:34-03:00",
       "precio_centavos": 40976300,
-      "referencia_centavos": 51809418,
-      "referencia_tienda": "Promedio de 14 tiendas",
+      "referencia_centavos": 51948611,
+      "referencia_tienda": "Promedio de 13 tiendas",
       "referencia_url": "https://www.naldo.com.ar/moto-g47-5g-negro-4-128gb-6-72--407091/p",
       "referencias": [
         {
-          "observado": "2026-12-22T14:11:45-03:00",
+          "observado": "2026-12-22T17:40:12-03:00",
           "precio_centavos": 46749915,
           "tienda": "Naldo",
           "url": "https://www.naldo.com.ar/moto-g47-5g-negro-4-128gb-6-72--407091/p"
         },
         {
-          "observado": "2026-12-22T01:39:28-03:00",
+          "observado": "2026-12-22T16:47:17-03:00",
           "precio_centavos": 48399912,
           "tienda": "Casa El Gato",
           "url": "https://www.casaelgato.com.ar/smartphones/31326-tellibre-motorola-g47-xt2625-1-4gb-128gb-impenetrable-gris.html"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
-          "precio_centavos": 49999900,
-          "tienda": "Provincia Compras",
-          "url": "https://www.provinciacompras.com.ar/celular-motorola-moto-g47-128gb-4gb-ram-impenetrable-337228/p"
-        },
-        {
-          "observado": "2026-12-22T13:43:19-03:00",
+          "observado": "2026-12-22T17:42:31-03:00",
           "precio_centavos": 50599900,
           "tienda": "Rodo",
           "url": "https://www.rodo.com.ar/celular-motorola-moto-g47-pbcg0042ar-5g-4-128gb-pantone-impenetrable-gris.html"
         },
         {
-          "observado": "2026-12-22T13:41:03-03:00",
+          "observado": "2026-12-22T17:40:03-03:00",
           "precio_centavos": 50999900,
           "tienda": "Novogar",
           "url": "https://www.novogar.com.ar/tienda/telefonia/celulares/android/celular-moto-g47-gris-4gb-128gb-67-camara-50mp"
         },
         {
-          "observado": "2026-12-22T13:36:35-03:00",
+          "observado": "2026-12-22T17:36:10-03:00",
           "precio_centavos": 50999900,
           "tienda": "Casa del Audio",
           "url": "https://casadelaudio.com/celular-motorola-g47-6-72-4gb-128gb-nfc-fuchsia-red.html"
         },
         {
-          "observado": "2026-12-22T13:36:53-03:00",
+          "observado": "2026-12-22T17:36:35-03:00",
           "precio_centavos": 51543920,
           "tienda": "Castillo",
           "url": "https://www.castillo.com.ar/motorola-g47-oc-4gb-128gb-gri/p"
@@ -1224,31 +1242,31 @@
           "url": "https://www.oscarbarbieri.com/celular-motorola-g47-5g-octa-core-4gb-128gb-gris"
         },
         {
-          "observado": "2026-12-22T14:12:13-03:00",
+          "observado": "2026-12-22T17:38:15-03:00",
           "precio_centavos": 52999900,
           "tienda": "Cetrogar",
           "url": "https://www.cetrogar.com.ar/celular-motorola-g47-pantone-6-72--4gb-128gb-fuchsia-red-te3526/p"
         },
         {
-          "observado": "2026-12-22T13:42:32-03:00",
+          "observado": "2026-12-22T17:41:30-03:00",
           "precio_centavos": 53889999,
           "tienda": "Petenatti Hogar",
           "url": "https://www.petenattihogar.com.ar/te-celular-motorola-g47-gris-4gb-128gb/p"
         },
         {
-          "observado": "2026-12-22T13:47:17-03:00",
+          "observado": "2026-12-22T17:44:43-03:00",
           "precio_centavos": 54999000,
           "tienda": "Yuhmak Hogar",
           "url": "https://www.yuhmakhogar.com/celular-motorola-g47-gris-4-128-gb-pbcg0042ar-dh2/p"
         },
         {
-          "observado": "2026-12-22T13:40:25-03:00",
+          "observado": "2026-12-22T17:40:14-03:00",
           "precio_centavos": 54999900,
           "tienda": "Coppel",
           "url": "https://www.coppel.com.ar/celular-motorola-g47-4gb-128gb-fuchsia-red-735663/p"
         },
         {
-          "observado": "2026-12-22T13:42:43-03:00",
+          "observado": "2026-12-22T17:41:55-03:00",
           "precio_centavos": 54999900,
           "tienda": "OnCity",
           "url": "https://www.oncity.com/celular-motorola-moto-g47-5g-4-gb-128-gb-nfc-dual-sim-fuchsia-red-157985/p"
@@ -1282,13 +1300,13 @@
       "tipo": "modelo"
     },
     "soloprecio:b279d8cb645e4795ebcc": {
-      "ahorro_porcentaje": 25.4,
-      "cantidad_referencias": 8,
+      "ahorro_porcentaje": 28.7,
+      "cantidad_referencias": 9,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-21T06:08:36-03:00",
+      "observado": "2026-12-21T23:09:52-03:00",
       "precio_centavos": 24567075,
-      "referencia_centavos": 32926252,
-      "referencia_tienda": "Promedio de 8 tiendas",
+      "referencia_centavos": 34467757,
+      "referencia_tienda": "Promedio de 9 tiendas",
       "referencia_url": "https://riiing.com.ar/p/celular-samsung-galaxy-a07-4-64-gb/",
       "referencias": [
         {
@@ -1298,7 +1316,7 @@
           "url": "https://riiing.com.ar/p/celular-samsung-galaxy-a07-4-64-gb/"
         },
         {
-          "observado": "2026-12-21T06:08:36-03:00",
+          "observado": "2026-12-22T16:44:41-03:00",
           "precio_centavos": 29999913,
           "tienda": "Electro Misiones",
           "url": "https://www.electromisiones.com.ar/telefonos_celulares_libres/27608-samsung_galaxy_a07_64gb4gb_a075m_violeta_sm_a075mlvvaro.html"
@@ -1316,7 +1334,7 @@
           "url": "https://www.cordobadigital.net/producto/samsung-galaxy-a07-64gb-4gb"
         },
         {
-          "observado": "2026-12-22T14:12:34-03:00",
+          "observado": "2026-12-22T17:39:16-03:00",
           "precio_centavos": 31580400,
           "tienda": "Maxihogar",
           "url": "https://www.maxihogar.com.ar/celular-samsung-galaxy-a07-liberado-4gb-ram-64gb-39342/p"
@@ -1328,16 +1346,22 @@
           "url": "https://loquiero.com.ar/product/samsung-a07-4gb-64gb/"
         },
         {
-          "observado": "2026-12-22T13:43:59-03:00",
+          "observado": "2026-12-22T17:42:37-03:00",
           "precio_centavos": 33089900,
           "tienda": "Previsora del Paraná",
           "url": "https://tienda.previsoradelparana.com/celular-galaxy-a07-4gb-ram-64gb-rom-green---samsung-sm-a075mzgvaro/p"
         },
         {
-          "observado": "2026-12-22T16:33:01-03:00",
+          "observado": "2026-12-22T19:15:08-03:00",
           "precio_centavos": 45900000,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/samsung-galaxy-a07-64gb-4gb-ram-6-7-pulgadas-22619781/"
+        },
+        {
+          "observado": "2026-12-22T16:49:46-03:00",
+          "precio_centavos": 46799800,
+          "tienda": "Tienda Galicia",
+          "url": "https://tienda.galicia.ar/smartphones/471916-celular-samsung-a-07-4-gb-ram-64-gb-rom-negro-8806099122164.html"
         }
       ],
       "tipo": "modelo"
@@ -1365,7 +1389,7 @@
           "url": "https://loquiero.com.ar/product/samsung-s26-12gb-256gb/"
         },
         {
-          "observado": "2026-12-22T14:12:13-03:00",
+          "observado": "2026-12-22T17:38:15-03:00",
           "precio_centavos": 199999900,
           "tienda": "Cetrogar",
           "url": "https://www.cetrogar.com.ar/celular-samsung-galaxy-s26-6-3-12gb-256gb-black-te3492/p"
@@ -1389,13 +1413,13 @@
           "url": "https://smarts.com.ar/producto/celular-samsung-s26-12gb-256gb-violet/"
         },
         {
-          "observado": "2026-12-22T13:43:19-03:00",
+          "observado": "2026-12-22T17:42:31-03:00",
           "precio_centavos": 220000000,
           "tienda": "Rodo",
           "url": "https://www.rodo.com.ar/celular-samsung-galaxy-s26-5g-12-256gb-black.html"
         },
         {
-          "observado": "2026-12-22T13:42:38-03:00",
+          "observado": "2026-12-22T17:41:28-03:00",
           "precio_centavos": 228637500,
           "tienda": "Pardo",
           "url": "https://www.pardo.com.ar/celular-smartphone-samsung-galaxy-s26-6-3-pulgadas-256-gb-12-gb-ram-snapdragon-8-elite-5g-sm-s942b-114699/p"
@@ -1432,13 +1456,13 @@
           "url": "https://tecnolobbyx.com/producto/samsung-galaxy-a36-5g-8-128gb/"
         },
         {
-          "observado": "2026-12-22T16:33:28-03:00",
+          "observado": "2026-12-22T19:16:20-03:00",
           "precio_centavos": 106999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/samsung-galaxy-a36-5g-128gb-8gb-ram-dual-sim-amoled-120hz-23005621/"
         },
         {
-          "observado": "2026-12-22T13:42:43-03:00",
+          "observado": "2026-12-22T17:41:55-03:00",
           "precio_centavos": 106999900,
           "tienda": "OnCity",
           "url": "https://www.oncity.com/samsung-galaxy-a36-5g-128gb-8gb-ram-dual-sim---amoled-120hz-154709/p"
@@ -1447,15 +1471,21 @@
       "tipo": "modelo"
     },
     "soloprecio:c805c32aca05af90c99b": {
-      "ahorro_porcentaje": 28.8,
-      "cantidad_referencias": 5,
+      "ahorro_porcentaje": 30.4,
+      "cantidad_referencias": 6,
       "fuente": "SoloPrecio",
       "observado": "2026-12-21T23:09:44-03:00",
-      "precio_centavos": 38399900,
-      "referencia_centavos": 53903944,
-      "referencia_tienda": "Promedio de 5 tiendas",
-      "referencia_url": "https://loquiero.com.ar/product/moto-g35-5g-4gb-256gb/",
+      "precio_centavos": 35700000,
+      "referencia_centavos": 51319936,
+      "referencia_tienda": "Promedio de 6 tiendas",
+      "referencia_url": "https://www.cordobadigital.net/producto/motorola-moto-g35-5g-256gb-4gb-slim",
       "referencias": [
+        {
+          "observado": "2026-12-21T23:09:44-03:00",
+          "precio_centavos": 38399900,
+          "tienda": "Cordoba Digital",
+          "url": "https://www.cordobadigital.net/producto/motorola-moto-g35-5g-256gb-4gb-slim"
+        },
         {
           "observado": "2026-12-22T14:10:33-03:00",
           "precio_centavos": 41420000,
@@ -1469,7 +1499,7 @@
           "url": "https://www.casamandrile.com.ar/productos/celular-libre-motorola-g35-5g-4gb-256gb-dual-sim-negro-exsfb/"
         },
         {
-          "observado": "2026-12-22T16:33:07-03:00",
+          "observado": "2026-12-22T19:15:23-03:00",
           "precio_centavos": 53399900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-moto-g35-4gb-256gb-naranja-pb3g0065ar-990295587/"
@@ -1481,7 +1511,7 @@
           "url": "https://tecnolobbyx.com/producto/motorola-g35-4gb-256gb/"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 70399900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-moto-g35-4gb-256gb-naranja-pb3g0065ar-326477/p"
@@ -1506,7 +1536,7 @@
           "url": "https://loquiero.com.ar/product/moto-edge-50-fusion-5g-8gb-256gb/"
         },
         {
-          "observado": "2026-12-22T16:33:13-03:00",
+          "observado": "2026-12-22T19:15:35-03:00",
           "precio_centavos": 64881000,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-edge-50-fusion-5g-256gb-8gb-ram-forest-green-23326609/"
@@ -1518,7 +1548,7 @@
           "url": "https://tecnolobbyx.com/producto/motorola-edge-50-fusion-5g-8-256gb-sin-cargador/"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 86099900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-edge-50-fusion-5g-8gb-256gb-marshmallow-blue-pb1w0039ar-322458/p"
@@ -1530,14 +1560,14 @@
       "ahorro_porcentaje": 28.5,
       "cantidad_referencias": 3,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-22T01:38:48-03:00",
+      "observado": "2026-12-22T14:10:48-03:00",
       "precio_centavos": 87700000,
       "referencia_centavos": 122720561,
       "referencia_tienda": "Promedio de 3 tiendas",
       "referencia_url": "https://www.mgmstore.com.ar/Samsung-Galaxy-A56-5G-256GB-12GB",
       "referencias": [
         {
-          "observado": "2026-12-22T01:38:48-03:00",
+          "observado": "2026-12-22T16:46:33-03:00",
           "precio_centavos": 94999900,
           "tienda": "MGM Store",
           "url": "https://www.mgmstore.com.ar/Samsung-Galaxy-A56-5G-256GB-12GB"
@@ -1549,7 +1579,7 @@
           "url": "https://www.tiendamstore.com/productos/samsung-galaxy-a56-5g-dual-sim-256gb-12gb-ram-1j00m/"
         },
         {
-          "observado": "2026-12-22T16:33:46-03:00",
+          "observado": "2026-12-22T19:17:11-03:00",
           "precio_centavos": 177161864,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/smartphone-samsung-galaxy-a56-5g-2025-256-gb-12-gb-ram-ip67-23221557/"
@@ -1558,26 +1588,26 @@
       "tipo": "modelo"
     },
     "soloprecio:d327685d6ddb396c17fa": {
-      "ahorro_porcentaje": 20.5,
+      "ahorro_porcentaje": 31.3,
       "cantidad_referencias": 10,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-21T06:08:41-03:00",
-      "precio_centavos": 29700000,
-      "referencia_centavos": 37380760,
+      "observado": "2026-12-21T23:09:43-03:00",
+      "precio_centavos": 25559910,
+      "referencia_centavos": 37200769,
       "referencia_tienda": "Promedio de 10 tiendas",
-      "referencia_url": "https://www.cordobadigital.net/producto/samsung-galaxy-a07-128gb-4gb",
+      "referencia_url": "https://www.ventaconcretada.com/producto/samsung-galaxy-a07-128gb/",
       "referencias": [
+        {
+          "observado": "2026-12-22T14:10:41-03:00",
+          "precio_centavos": 29700000,
+          "tienda": "VentaConcretada",
+          "url": "https://www.ventaconcretada.com/producto/samsung-galaxy-a07-128gb/"
+        },
         {
           "observado": "2026-12-21T23:09:43-03:00",
           "precio_centavos": 31099900,
           "tienda": "Cordoba Digital",
           "url": "https://www.cordobadigital.net/producto/samsung-galaxy-a07-128gb-4gb"
-        },
-        {
-          "observado": "2026-12-22T14:11:45-03:00",
-          "precio_centavos": 31499910,
-          "tienda": "Naldo",
-          "url": "https://www.naldo.com.ar/galaxy-a07-green-4-128gb-6-7--406926-1/p"
         },
         {
           "observado": "2026-12-22T14:42:14-03:00",
@@ -1598,7 +1628,7 @@
           "url": "https://loquiero.com.ar/product/samsung-a07-4gb-128gb/"
         },
         {
-          "observado": "2026-12-21T06:08:41-03:00",
+          "observado": "2026-12-22T16:44:48-03:00",
           "precio_centavos": 34999881,
           "tienda": "Electro Misiones",
           "url": "https://www.electromisiones.com.ar/telefonos_celulares_libres/27708-celular_samsung_galaxy_a075m_a07_4gb_ram_128gb_verde.html"
@@ -1610,13 +1640,13 @@
           "url": "https://riiing.com.ar/p/celular-samsung-galaxy-a07-4-128-gb/"
         },
         {
-          "observado": "2026-12-22T13:43:59-03:00",
+          "observado": "2026-12-22T17:42:37-03:00",
           "precio_centavos": 39779900,
           "tienda": "Previsora del Paraná",
           "url": "https://tienda.previsoradelparana.com/celular-galaxy-a07-4gb-ram-128gb-rom-green---samsung-sm-a075mzgearo/p"
         },
         {
-          "observado": "2026-12-22T16:33:04-03:00",
+          "observado": "2026-12-22T19:15:23-03:00",
           "precio_centavos": 49990000,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/samsung-galaxy-a07-128gb-4gb-ram-6-7-pulgadas-22619782/"
@@ -1641,7 +1671,7 @@
       "referencia_url": "https://www.mgmstore.com.ar/Motorola-Moto-G86-5G-256GB-8GB",
       "referencias": [
         {
-          "observado": "2026-12-22T01:38:48-03:00",
+          "observado": "2026-12-22T16:46:33-03:00",
           "precio_centavos": 59999900,
           "tienda": "MGM Store",
           "url": "https://www.mgmstore.com.ar/Motorola-Moto-G86-5G-256GB-8GB"
@@ -1659,7 +1689,7 @@
           "url": "https://loquiero.com.ar/product/moto-g86-5g-8gb-256gb/"
         },
         {
-          "observado": "2026-12-22T13:36:53-03:00",
+          "observado": "2026-12-22T17:36:35-03:00",
           "precio_centavos": 73095920,
           "tienda": "Castillo",
           "url": "https://www.castillo.com.ar/celular-motorola-moto-g86-5g-oc-6-67-8gb-256gbcerez/p"
@@ -1689,13 +1719,13 @@
           "url": "https://tecnolobbyx.com/producto/motorola-g86-5g-8gb-256gb/"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 94335900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-libre-g86-8-gb-256-gb-motorola-xt2527-1-5g-279939/p"
         },
         {
-          "observado": "2026-12-22T01:42:06-03:00",
+          "observado": "2026-12-22T16:49:46-03:00",
           "precio_centavos": 128115900,
           "tienda": "Tienda Galicia",
           "url": "https://tienda.galicia.ar/telefonia/472815-celular-motorola-g-86-5-g-6-7-p-50-m-8-256-gb-cosmic-sky-7790894901738.html"
@@ -1732,7 +1762,7 @@
           "url": "https://tecnolobbyx.com/producto/motorola-edge-60-pro-5g-12-512gb/"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 143499900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-edge-60-pro-512gb-12gb-sparking-grape-pb7x0020ar-326421/p"
@@ -1741,13 +1771,13 @@
       "tipo": "modelo"
     },
     "soloprecio:ec7a5858c558c6d6aa5b": {
-      "ahorro_porcentaje": 20.3,
-      "cantidad_referencias": 11,
+      "ahorro_porcentaje": 20.1,
+      "cantidad_referencias": 10,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-21T06:08:38-03:00",
+      "observado": "2026-12-21T23:09:49-03:00",
       "precio_centavos": 69999900,
-      "referencia_centavos": 87787203,
-      "referencia_tienda": "Promedio de 11 tiendas",
+      "referencia_centavos": 87565941,
+      "referencia_tienda": "Promedio de 10 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/samsung-galaxy-a27-5g-256gb-8gb/",
       "referencias": [
         {
@@ -1763,7 +1793,7 @@
           "url": "https://www.cordobadigital.net/producto/samsung-galaxy-a27-5g-256gb-8gb"
         },
         {
-          "observado": "2026-12-22T13:41:03-03:00",
+          "observado": "2026-12-22T17:40:03-03:00",
           "precio_centavos": 78999900,
           "tienda": "Novogar",
           "url": "https://www.novogar.com.ar/tienda/telefonia/celulares/android/celular-galaxy-a27-samsung-negro-5g-67-8gb256gb-5000-mah"
@@ -1775,22 +1805,16 @@
           "url": "https://loquiero.com.ar/product/samsung-a27-5g-8gb-256gb/"
         },
         {
-          "observado": "2026-12-22T16:33:21-03:00",
+          "observado": "2026-12-22T19:15:59-03:00",
           "precio_centavos": 88999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-samsung-galaxy-a27-5g-256gb-8gb-ram-negro-990311174/"
         },
         {
-          "observado": "2026-12-22T13:43:19-03:00",
+          "observado": "2026-12-22T17:42:31-03:00",
           "precio_centavos": 88999900,
           "tienda": "Rodo",
           "url": "https://www.rodo.com.ar/celular-samsung-galaxy-a27-sm-a276bzkfaro-5g-8-256gb-black.html"
-        },
-        {
-          "observado": "2026-12-21T06:08:38-03:00",
-          "precio_centavos": 89999820,
-          "tienda": "Electro Misiones",
-          "url": "https://www.electromisiones.com.ar/telefonos_celulares_libres/27705-celular_samsung_galaxy_a27_5g_8gb_ram_256gb_negro.html"
         },
         {
           "observado": "2026-12-22T14:44:05-03:00",
@@ -1799,7 +1823,7 @@
           "url": "https://milleniumelectrodomestico.mitiendanube.com/productos/celular-samsung-a27-8-256-gb-nb0bg/"
         },
         {
-          "observado": "2026-12-22T14:11:51-03:00",
+          "observado": "2026-12-22T17:40:12-03:00",
           "precio_centavos": 98999910,
           "tienda": "Naldo",
           "url": "https://www.naldo.com.ar/galaxy-a27-5g-black-8-256gb-6-7--407160/p"
@@ -1836,7 +1860,7 @@
           "url": "https://www.cordobadigital.net/producto/motorola-moto-g56-5g-256gb-8gb"
         },
         {
-          "observado": "2026-12-22T01:38:48-03:00",
+          "observado": "2026-12-22T16:46:33-03:00",
           "precio_centavos": 54999900,
           "tienda": "MGM Store",
           "url": "https://www.mgmstore.com.ar/Motorola-Moto-G56-5G-256GB-8GB"
@@ -1860,13 +1884,13 @@
           "url": "https://selexhogar.com.ar/shop/celular-motorola-g56-256gb-8gb-ram-misty-grey-xt2529-1/"
         },
         {
-          "observado": "2026-12-22T16:33:16-03:00",
+          "observado": "2026-12-22T19:15:41-03:00",
           "precio_centavos": 72050000,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/motorola-moto-g56-8-256gb-azul-oscuro-23004977/"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 73019900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-g56-xt2529-1-256gb-8gb-295308/p"
@@ -1878,13 +1902,13 @@
           "url": "https://tecnolobbyx.com/producto/motorola-g56-5g-8gb-256gb/"
         },
         {
-          "observado": "2026-12-22T13:42:43-03:00",
+          "observado": "2026-12-22T17:41:55-03:00",
           "precio_centavos": 90099900,
           "tienda": "OnCity",
           "url": "https://www.oncity.com/celular-motorola-moto-g56-256gb-8gb-ram-libre-5g-156793/p"
         },
         {
-          "observado": "2026-12-22T01:42:06-03:00",
+          "observado": "2026-12-22T16:49:46-03:00",
           "precio_centavos": 93993900,
           "tienda": "Tienda Galicia",
           "url": "https://tienda.galicia.ar/smartphones/442089-motorola-moto-g-56-256-gb-8-gb-ram-gris-7790894901752.html"
@@ -1915,7 +1939,7 @@
           "url": "https://loquiero.com.ar/product/samsung-a56-5g-8gb-256gb/"
         },
         {
-          "observado": "2026-12-22T16:33:31-03:00",
+          "observado": "2026-12-22T19:16:20-03:00",
           "precio_centavos": 111900000,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/samsung-galaxy-a56-5g-256gb-8gb-ram-6-5-pulgadas-22767921/"
@@ -1927,7 +1951,7 @@
           "url": "https://tecnolobbyx.com/producto/samsung-galaxy-a56-5g-8-256gb/"
         },
         {
-          "observado": "2026-12-22T13:47:17-03:00",
+          "observado": "2026-12-22T17:44:43-03:00",
           "precio_centavos": 119999000,
           "tienda": "Yuhmak Hogar",
           "url": "https://www.yuhmakhogar.com/celular-samsung-a56-256gb-8gb-ram-awesome-light-dh2/p"
@@ -1939,7 +1963,7 @@
           "url": "https://www.oscarbarbieri.com/celular-samsung-a56-5g-octa-core-8gb-256gb-dual-sim-graphite"
         },
         {
-          "observado": "2026-12-22T13:43:59-03:00",
+          "observado": "2026-12-22T17:42:37-03:00",
           "precio_centavos": 132359900,
           "tienda": "Previsora del Paraná",
           "url": "https://tienda.previsoradelparana.com/celular-galaxy-a56-awesome-pink-5g-8gb-ram-256gb-rom---samsung-sm-a566elifaro/p"
@@ -1951,32 +1975,32 @@
       "ahorro_porcentaje": 35.9,
       "cantidad_referencias": 4,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-22T13:43:59-03:00",
+      "observado": "2026-12-22T14:11:37-03:00",
       "precio_centavos": 34741200,
       "referencia_centavos": 54172425,
       "referencia_tienda": "Promedio de 4 tiendas",
       "referencia_url": "https://tienda.previsoradelparana.com/celular-motorola-moto-g35-5g-naranja-4gb-ram-128gb-rom-pb3g0031ar--1001382/p",
       "referencias": [
         {
-          "observado": "2026-12-22T13:43:59-03:00",
+          "observado": "2026-12-22T17:42:37-03:00",
           "precio_centavos": 49999900,
           "tienda": "Previsora del Paraná",
           "url": "https://tienda.previsoradelparana.com/celular-motorola-moto-g35-5g-naranja-4gb-ram-128gb-rom-pb3g0031ar--1001382/p"
         },
         {
-          "observado": "2026-12-22T13:44:59-03:00",
+          "observado": "2026-12-22T17:43:44-03:00",
           "precio_centavos": 52699900,
           "tienda": "Provincia Compras",
           "url": "https://www.provinciacompras.com.ar/celular-motorola-moto-g35-5g-4gb-128gb-leaf-green-pb3g0030ar-325072/p"
         },
         {
-          "observado": "2026-12-22T16:33:07-03:00",
+          "observado": "2026-12-22T19:15:29-03:00",
           "precio_centavos": 54999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-moto-g35-5g-4gb-128gb-leaf-green-pb3g0030ar-990295741/"
         },
         {
-          "observado": "2026-12-22T15:06:35-03:00",
+          "observado": "2026-12-22T19:07:46-03:00",
           "precio_centavos": 58990000,
           "tienda": "Pixel Store",
           "url": "https://pixelstore.com.ar/producto/telefono-celular-moto-g35-5g-128gb-4gb-xt2433-2/?utm_source=soloprecio&utm_medium=comparador"
@@ -2007,7 +2031,7 @@
           "url": "https://loquiero.com.ar/product/samsung-a27-5g-6gb-128gb/"
         },
         {
-          "observado": "2026-12-22T01:38:48-03:00",
+          "observado": "2026-12-22T16:46:33-03:00",
           "precio_centavos": 64999900,
           "tienda": "MGM Store",
           "url": "https://www.mgmstore.com.ar/Samsung-Galaxy-A27-5G-128GB-6GB"
@@ -2019,7 +2043,7 @@
           "url": "https://tecnolobbyx.com/producto/samsung-galaxy-a27-5g-6-128gb/"
         },
         {
-          "observado": "2026-12-22T16:33:21-03:00",
+          "observado": "2026-12-22T19:15:59-03:00",
           "precio_centavos": 89990000,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-samsung-galaxy-a27-5g-128gb-6gb-ram-6-7-pulgadas-23085713/"
@@ -2034,7 +2058,7 @@
       "comercio": "Provincia Compras",
       "disponible": true,
       "foto": "https://riiing.com.ar/wp-content/uploads/2025/03/2024_Lamu-Lite-GO-misty-blue-azul.png",
-      "observado_tienda": "2026-12-22T13:44:59-03:00",
+      "observado_tienda": "2026-12-22T17:43:44-03:00",
       "origen": "Provincia Compras",
       "precio_centavos": 24339900,
       "precio_vigente_centavos": 24339900,
@@ -2052,7 +2076,7 @@
       "precio_centavos": 28999900,
       "precio_vigente_centavos": 28999900,
       "rubro": "Celulares",
-      "titulo": "Telefono Celular Samsung Sm-A065Mzkaaro 64Gb · 4 GB RAM / 64 GB",
+      "titulo": "Samsung Galaxy A06 64GB · 4 GB RAM / 64 GB",
       "url": "https://riiing.com.ar/p/celular-samsung-galaxy-a06-64gb/"
     },
     {
@@ -2060,7 +2084,7 @@
       "comercio": "Fravega",
       "disponible": true,
       "foto": "https://armoto.vteximg.com.br/arquivos/ids/174603/i.png",
-      "observado_tienda": "2026-12-22T16:32:52-03:00",
+      "observado_tienda": "2026-12-22T19:14:17-03:00",
       "origen": "Fravega",
       "precio_centavos": 25999900,
       "precio_vigente_centavos": 25999900,
@@ -2078,21 +2102,21 @@
       "precio_centavos": 24567075,
       "precio_vigente_centavos": 24567075,
       "rubro": "Celulares",
-      "titulo": "Telefono Celular Samsung A 07 4GB RAM 64GBMI .(SM-A075MZKAARO) · 4 GB RAM / 64 GB",
+      "titulo": "Samsung Galaxy A07 4GB 64GB · 4 GB RAM / 64 GB",
       "url": "https://www.gammahogar.com.ar/productos/telefono-celular-samsung-a-07-4gb-ram-64gbmi-black-sm-a075mzkaaro-1lw5k/"
     },
     {
       "codigo": "soloprecio:d327685d6ddb396c17fa",
-      "comercio": "VentaConcretada",
+      "comercio": "Naldo",
       "disponible": true,
       "foto": "https://fotos.soloprecio.com.ar/fotos/8d2c97fcbe066886_800.webp?o=https%3A%2F%2F6weoa5xmoylnh9pt%2Epublic%2Eblob%2Evercel-storage%2Ecom%2Fproductos%2Fsamsung-galaxy-a07-128-gb-4-gb-ram-1babb5d7be278f246e7e15ce%2Ewebp",
-      "observado_tienda": "2026-12-22T14:10:41-03:00",
-      "origen": "VentaConcretada",
-      "precio_centavos": 29700000,
-      "precio_vigente_centavos": 29700000,
+      "observado_tienda": "2026-12-22T17:40:12-03:00",
+      "origen": "Naldo",
+      "precio_centavos": 25559910,
+      "precio_vigente_centavos": 25559910,
       "rubro": "Celulares",
       "titulo": "Samsung Galaxy A07 4GB 128GB · 4 GB RAM / 128 GB",
-      "url": "https://www.ventaconcretada.com/producto/samsung-galaxy-a07-128gb/"
+      "url": "https://www.naldo.com.ar/galaxy-a07-green-4-128gb-6-7--406926-1/p"
     },
     {
       "codigo": "soloprecio:765605ca1e80d012e227",
@@ -2104,7 +2128,7 @@
       "precio_centavos": 29700000,
       "precio_vigente_centavos": 29700000,
       "rubro": "Celulares",
-      "titulo": "Motorola G15 4GB 128GB · 4 GB RAM / 128 GB",
+      "titulo": "Motorola Moto G15 4GB 128GB · 4 GB RAM / 128 GB",
       "url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/"
     },
     {
@@ -2117,7 +2141,7 @@
       "precio_centavos": 36080000,
       "precio_vigente_centavos": 36080000,
       "rubro": "Celulares",
-      "titulo": "Motorola Moto G06 4GB/256GB · 4 GB RAM / 256 GB",
+      "titulo": "Motorola Moto G06 4GB 256GB · 4 GB RAM / 256 GB",
       "url": "https://loquiero.com.ar/product/moto-g06-4gb-256gb/"
     },
     {
@@ -2130,7 +2154,7 @@
       "precio_centavos": 34399900,
       "precio_vigente_centavos": 34399900,
       "rubro": "Celulares",
-      "titulo": "Motorola Moto G15 256 GB 4 GB RAM · 4 GB RAM / 256 GB",
+      "titulo": "Motorola Moto G15 4GB 256GB · 4 GB RAM / 256 GB",
       "url": "https://www.cordobadigital.net/producto/motorola-moto-g15-256gb-4gb"
     },
     {
@@ -2148,16 +2172,16 @@
     },
     {
       "codigo": "soloprecio:c805c32aca05af90c99b",
-      "comercio": "Cordoba Digital",
+      "comercio": "VentaConcretada",
       "disponible": true,
       "foto": "https://6weoa5xmoylnh9pt.public.blob.vercel-storage.com/productos/motorola-moto-g35-5g-256-gb-8-gb-ram-sin-cargador-4aae9c8f56d3da8d8715526d.webp",
-      "observado_tienda": "2026-12-21T23:09:44-03:00",
-      "origen": "Cordoba Digital",
-      "precio_centavos": 38399900,
-      "precio_vigente_centavos": 38399900,
+      "observado_tienda": "2026-12-22T14:10:41-03:00",
+      "origen": "VentaConcretada",
+      "precio_centavos": 35700000,
+      "precio_vigente_centavos": 35700000,
       "rubro": "Celulares",
-      "titulo": "Motorola Moto G35 5G 256 GB 4 GB RAM · 4 GB RAM / 256 GB",
-      "url": "https://www.cordobadigital.net/producto/motorola-moto-g35-5g-256gb-4gb-slim"
+      "titulo": "Motorola Moto G35 5G 4GB 256GB · 4 GB RAM / 256 GB",
+      "url": "https://www.ventaconcretada.com/producto/motorola-g35-256gb-8ram-5g/"
     },
     {
       "codigo": "soloprecio:876551aa49713932f4e9",
@@ -2177,12 +2201,12 @@
       "comercio": "Fravega",
       "disponible": true,
       "foto": "https://images.fravega.com/f500/3c91edf8b05311db48ccb6bb958f3701.jpg",
-      "observado_tienda": "2026-12-22T16:32:58-03:00",
+      "observado_tienda": "2026-12-22T19:16:23-03:00",
       "origen": "Fravega",
       "precio_centavos": 39999900,
       "precio_vigente_centavos": 39999900,
       "rubro": "Celulares",
-      "titulo": "Celular Motorola G37 4GB 128GB · 4 GB RAM / 128 GB",
+      "titulo": "Motorola Moto G37 4GB 128GB · 4 GB RAM / 128 GB",
       "url": "https://www.fravega.com/p/celular-motorola-g37-4gb-128gb-782959/"
     },
     {
@@ -2195,7 +2219,7 @@
       "precio_centavos": 40976300,
       "precio_vigente_centavos": 40976300,
       "rubro": "Celulares",
-      "titulo": "Celular Motorola G47 4gb 128gb Ds 5g Pantone Impenetrable · 4 GB RAM / 128 GB",
+      "titulo": "Motorola Moto G47 5G 4GB 128GB · 4 GB RAM / 128 GB",
       "url": "https://smarts.com.ar/producto/celular-motorola-g47-4gb-128gb-ds-5g-pantone-impenetrable/"
     },
     {
@@ -2234,7 +2258,7 @@
       "precio_centavos": 48700000,
       "precio_vigente_centavos": 48700000,
       "rubro": "Celulares",
-      "titulo": "Motorola G56 5G 8GB 256GB · 8 GB RAM / 256 GB",
+      "titulo": "Motorola Moto G56 5G 8GB 256GB · 8 GB RAM / 256 GB",
       "url": "https://www.ventaconcretada.com/producto/motorola-g56-5g-256gb-8gb-slim/"
     },
     {
@@ -2260,7 +2284,7 @@
       "precio_centavos": 53700000,
       "precio_vigente_centavos": 53700000,
       "rubro": "Celulares",
-      "titulo": "Motorola G86 5G 8GB 256GB · 8 GB RAM / 256 GB",
+      "titulo": "Motorola Moto G86 5G 8GB 256GB · 8 GB RAM / 256 GB",
       "url": "https://www.ventaconcretada.com/producto/motorola-g86-5g-256gb-8ram/"
     },
     {
@@ -2286,7 +2310,7 @@
       "precio_centavos": 67700000,
       "precio_vigente_centavos": 67700000,
       "rubro": "Celulares",
-      "titulo": "Celular Samsung A36 256gb 8 ram · 8 GB RAM / 256 GB",
+      "titulo": "Samsung Galaxy A36 8GB 256GB · 8 GB RAM / 256 GB",
       "url": "https://www.ventaconcretada.com/producto/samsung-galaxy-a36-5g-256gb-8ram/"
     },
     {
@@ -2299,7 +2323,7 @@
       "precio_centavos": 54700000,
       "precio_vigente_centavos": 54700000,
       "rubro": "Celulares",
-      "titulo": "Motorola G77 5G 8GB 256GB · 8 GB RAM / 256 GB",
+      "titulo": "Motorola Moto G77 5G 8GB 256GB · 8 GB RAM / 256 GB",
       "url": "https://www.ventaconcretada.com/producto/motorola-g77-5g-256gb-8gb/"
     },
     {
@@ -2333,12 +2357,12 @@
       "comercio": "MGM Store",
       "disponible": true,
       "foto": "https://fotos.soloprecio.com.ar/fotos/f47262e071a90fff_800.webp?o=https%3A%2F%2F6weoa5xmoylnh9pt%2Epublic%2Eblob%2Evercel-storage%2Ecom%2Fproductos%2Fsamsung-galaxy-a27-5g-256-gb-8-gb-ram-bbda584e00234be9390e5a40%2Ewebp",
-      "observado_tienda": "2026-12-22T01:38:48-03:00",
+      "observado_tienda": "2026-12-22T16:46:33-03:00",
       "origen": "MGM Store",
       "precio_centavos": 69999900,
       "precio_vigente_centavos": 69999900,
       "rubro": "Celulares",
-      "titulo": "Samsung Galaxy A27 5G 256GB 8GB RAM · 8 GB RAM / 256 GB",
+      "titulo": "Samsung Galaxy A27 5G 8GB 256GB · 8 GB RAM / 256 GB",
       "url": "https://www.mgmstore.com.ar/Samsung-Galaxy-A27-5G-256GB-8GB"
     },
     {
@@ -2359,12 +2383,12 @@
       "comercio": "MGM Store",
       "disponible": true,
       "foto": "https://www.mgmstore.com.ar/2100-home_default/Motorola-Edge-50-256GB-12GB.jpg",
-      "observado_tienda": "2026-12-22T01:38:48-03:00",
+      "observado_tienda": "2026-12-22T16:46:33-03:00",
       "origen": "MGM Store",
       "precio_centavos": 69999900,
       "precio_vigente_centavos": 69999900,
       "rubro": "Celulares",
-      "titulo": "Motorola Edge 50 256GB 12GB RAM · 12 GB RAM / 256 GB",
+      "titulo": "Motorola Edge 50 12GB 256GB · 12 GB RAM / 256 GB",
       "url": "https://www.mgmstore.com.ar/Motorola-Edge-50-256GB-12GB"
     },
     {
@@ -2390,7 +2414,7 @@
       "precio_centavos": 74287100,
       "precio_vigente_centavos": 74287100,
       "rubro": "Celulares",
-      "titulo": "Celular Motorola Edge 70 Fusion 12gb 256gb Pantone Country Air · 12 GB RAM / 256 GB",
+      "titulo": "Motorola Edge 70 Fusion 12GB 256GB · 12 GB RAM / 256 GB",
       "url": "https://smarts.com.ar/producto/celular-motorola-edge-70-fusion-12gb-256gb-pantone-country-air/"
     },
     {
@@ -2403,7 +2427,7 @@
       "precio_centavos": 79700000,
       "precio_vigente_centavos": 79700000,
       "rubro": "Celulares",
-      "titulo": "Celular Samsung Galaxy A56 5G 8/256GB · 8 GB RAM / 256 GB",
+      "titulo": "Samsung Galaxy A56 5G 8GB 256GB · 8 GB RAM / 256 GB",
       "url": "https://www.ventaconcretada.com/producto/samsung-galaxy-a56-5g-256gb-8-ram/"
     },
     {
@@ -2416,7 +2440,7 @@
       "precio_centavos": 79700000,
       "precio_vigente_centavos": 79700000,
       "rubro": "Celulares",
-      "titulo": "Celular Motorola Moto Edge 70 5G 8/256GB · 8 GB RAM / 256 GB",
+      "titulo": "Motorola Edge 70 5G 8GB 256GB · 8 GB RAM / 256 GB",
       "url": "https://www.ventaconcretada.com/producto/motorola-edge-70-5g-256gb-8gb/"
     },
     {
@@ -2442,7 +2466,7 @@
       "precio_centavos": 93740000,
       "precio_vigente_centavos": 93740000,
       "rubro": "Celulares",
-      "titulo": "Celular Motorola Moto Edge 60 Pro 5G 12/512GB · 12 GB RAM / 512 GB",
+      "titulo": "Motorola Edge 60 Pro 5G 12GB 512GB · 12 GB RAM / 512 GB",
       "url": "https://bigpoint.com.ar/motorola/moto-edge-60-pro-12gb-512-gb-rosario/"
     },
     {
@@ -2450,7 +2474,7 @@
       "comercio": "Tienda Galicia",
       "disponible": true,
       "foto": "https://tienda.galicia.ar/3100346-home_default/celular-motorola-razr-40-256-gb-8-gb-morado-amatista-paya-0022-ar.jpg",
-      "observado_tienda": "2026-12-22T01:42:06-03:00",
+      "observado_tienda": "2026-12-22T16:49:46-03:00",
       "origen": "Tienda Galicia",
       "precio_centavos": 124130931,
       "precio_vigente_centavos": 124130931,
@@ -2468,7 +2492,7 @@
       "precio_centavos": 134299915,
       "precio_vigente_centavos": 134299915,
       "rubro": "Celulares",
-      "titulo": "Motorola Edge 70 Pro 512 GB · 12 GB RAM / 512 GB",
+      "titulo": "Motorola Edge 70 Pro 512GB · 12 GB RAM / 512 GB",
       "url": "https://alclick.com.ar/productos/celular-motorola-edge-70-pro-12-512gb-blanco-16394/"
     },
     {
@@ -2481,7 +2505,7 @@
       "precio_centavos": 151700000,
       "precio_vigente_centavos": 151700000,
       "rubro": "Celulares",
-      "titulo": "Celular Samsung Galaxy S26 5G 12/256GB · 12 GB RAM / 256 GB",
+      "titulo": "Samsung Galaxy S26 5G 12GB 256GB · 12 GB RAM / 256 GB",
       "url": "https://www.ventaconcretada.com/producto/samsung-galaxy-s26-5g-256gb-12gb/"
     },
     {
@@ -2501,13 +2525,13 @@
       "codigo": "soloprecio:669aced5d00434bc2bcf",
       "comercio": "VentaConcretada",
       "disponible": true,
-      "foto": "https://www.ventaconcretada.com/wp-content/uploads/2026/04/Samsung-Galaxy-S26-5G-256GB-12GB.webp",
+      "foto": "https://www.mgmstore.com.ar/2676-home_default/Samsung-S26-5G-512GB.jpg",
       "observado_tienda": "2026-12-22T14:10:48-03:00",
       "origen": "VentaConcretada",
       "precio_centavos": 174700000,
       "precio_vigente_centavos": 174700000,
       "rubro": "Celulares",
-      "titulo": "Samsung Galaxy S26 5G 12GB 512GB · 12 GB RAM / 512 GB",
+      "titulo": "Samsung Galaxy S26 5G 512GB · 12 GB RAM / 512 GB",
       "url": "https://www.ventaconcretada.com/producto/samsung-galaxy-s26-5g-512gb-12gb/"
     },
     {
@@ -2533,7 +2557,7 @@
       "precio_centavos": 235700000,
       "precio_vigente_centavos": 235700000,
       "rubro": "Celulares",
-      "titulo": "Celular Samsung Galaxy S26 Ultra 5G 12/512GB · 12 GB RAM / 512 GB",
+      "titulo": "Samsung Galaxy S26 Ultra 5G 12GB 512GB · 12 GB RAM / 512 GB",
       "url": "https://www.ventaconcretada.com/producto/samsung-galaxy-s26-ultra-5g-512gb-12gb/"
     },
     {
