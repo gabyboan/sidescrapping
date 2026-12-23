@@ -1,39 +1,45 @@
 {
-  "actualizado": "2026-12-23T04:50:50-03:00",
+  "actualizado": "2026-12-23T12:46:22-03:00",
   "comparaciones": {
     "22487-QABC42": {
-      "ahorro_porcentaje": 61.2,
-      "cantidad_referencias": 4,
+      "ahorro_porcentaje": 56.4,
+      "cantidad_referencias": 5,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-22T14:44:00-03:00",
+      "observado": "2026-12-23T04:01:34-03:00",
       "precio_centavos": 14995000,
-      "referencia_centavos": 38649705,
-      "referencia_tienda": "Promedio de 4 tiendas",
+      "referencia_centavos": 34372350,
+      "referencia_tienda": "Promedio de 5 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/",
       "referencias": [
         {
-          "observado": "2026-12-22T20:09:10-03:00",
+          "observado": "2026-12-23T04:01:34-03:00",
           "precio_centavos": 29700000,
           "tienda": "VentaConcretada",
           "url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/"
         },
         {
-          "observado": "2026-12-22T16:43:13-03:00",
+          "observado": "2026-12-23T07:25:46-03:00",
+          "precio_centavos": 29999900,
+          "tienda": "Fravega",
+          "url": "https://www.fravega.com/p/celular-motorola-moto-g15-4gb-128gb-sunrise-orange-xt2521-na-990219998/"
+        },
+        {
+          "observado": "2026-12-23T06:44:18-03:00",
+          "precio_centavos": 32291931,
+          "tienda": "Tienda Galicia",
+          "url": "https://tienda.galicia.ar/telefonia/447873-celular-motorola-moto-g15-4gb-128gb-iguana-green-pb6d0034ar.html"
+        },
+        {
+          "observado": "2026-12-23T06:38:13-03:00",
           "precio_centavos": 39919920,
           "tienda": "Icasa Hogar",
           "url": "https://www.icasahogar.com.ar/celulares/16682-celular-motorola-moto-g15-sunrise-orange-4gb-ram-128gb.html"
         },
         {
-          "observado": "2026-12-22T14:44:00-03:00",
+          "observado": "2026-12-23T05:52:59-03:00",
           "precio_centavos": 39950000,
           "tienda": "Millenium Electro",
           "url": "https://milleniumelectrodomestico.mitiendanube.com/productos/celular-motorola-moto-g15-4-128-gb/"
-        },
-        {
-          "observado": "2026-12-22T20:13:06-03:00",
-          "precio_centavos": 45028900,
-          "tienda": "Provincia Compras",
-          "url": "https://www.provinciacompras.com.ar/celular-motorola-moto-g15-xt2521-2-128gb-4gb-282496/p"
         }
       ],
       "tipo": "modelo"
