@@ -1,39 +1,45 @@
 {
-  "actualizado": "2026-12-23T22:55:03-03:00",
+  "actualizado": "2026-12-24T05:46:42-03:00",
   "comparaciones": {
     "22487-QABC42": {
-      "ahorro_porcentaje": 57.6,
-      "cantidad_referencias": 5,
+      "ahorro_porcentaje": 58.5,
+      "cantidad_referencias": 6,
       "fuente": "SoloPrecio",
-      "observado": "2026-12-23T15:30:54-03:00",
+      "observado": "2026-12-23T06:38:13-03:00",
       "precio_centavos": 14995000,
-      "referencia_centavos": 35366546,
-      "referencia_tienda": "Promedio de 5 tiendas",
+      "referencia_centavos": 36125442,
+      "referencia_tienda": "Promedio de 6 tiendas",
       "referencia_url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/",
       "referencias": [
         {
-          "observado": "2026-12-23T15:30:54-03:00",
+          "observado": "2026-12-24T01:30:32-03:00",
           "precio_centavos": 30591000,
           "tienda": "VentaConcretada",
           "url": "https://www.ventaconcretada.com/producto/motorola-g15-128gb/"
         },
         {
-          "observado": "2026-12-23T16:28:24-03:00",
+          "observado": "2026-12-24T02:40:19-03:00",
           "precio_centavos": 32291931,
           "tienda": "Tienda Galicia",
           "url": "https://tienda.galicia.ar/telefonia/447873-celular-motorola-moto-g15-4gb-128gb-iguana-green-pb6d0034ar.html"
         },
         {
-          "observado": "2026-12-23T21:16:23-03:00",
+          "observado": "2026-12-24T03:24:42-03:00",
           "precio_centavos": 36999900,
           "tienda": "Fravega",
           "url": "https://www.fravega.com/p/celular-motorola-g15-128gb-4gb-verde-990295682/"
         },
         {
-          "observado": "2026-12-23T21:11:00-03:00",
+          "observado": "2026-12-24T01:36:20-03:00",
           "precio_centavos": 36999900,
           "tienda": "Bringeri",
           "url": "https://www.bringeri.com.ar/celular-motorola-g15-naranja-4-128gb/p"
+        },
+        {
+          "observado": "2026-12-23T06:38:13-03:00",
+          "precio_centavos": 39919920,
+          "tienda": "Icasa Hogar",
+          "url": "https://www.icasahogar.com.ar/celulares/16682-celular-motorola-moto-g15-sunrise-orange-4gb-ram-128gb.html"
         },
         {
           "observado": "2026-12-23T18:40:50-03:00",
